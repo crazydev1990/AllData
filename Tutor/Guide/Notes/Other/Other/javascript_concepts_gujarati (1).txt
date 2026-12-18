@@ -1,0 +1,293 @@
+============================================================
+THE MODERN JAVASCRIPT TUTORIAL - DETAILED SYLLABUS
+============================================================
+ભાષા: સરળ ગુજરાતી (Simple Gujarati)
+તમામ મુખ્ય વિષયોની વ્યાખ્યા (Definition), વપરાશ (Usage), સિન્ટેક્સ (Syntax), અને ઉદાહરણો (Examples)
+
+------------------------------------------------------------
+1. JavaScript Fundamentals (જાવાસ્ક્રિપ્ટના પાયાના નિયમો)
+------------------------------------------------------------
+
+● Variables (વેરિયેબલ્સ)
+- Definition: ડેટા અથવા માહિતીને મેમરીમાં સ્ટોર કરવા માટેનું એક કન્ટેનર કે બોક્સ છે.
+- Usage: પ્રોગ્રામ રન થાય ત્યારે કોઈપણ વેલ્યુને સાચવી રાખવા અને પછીથી વાપરવા માટે.
+- Syntax:
+  let variableName = value;
+  const constantName = value;
+- Examples:
+  let age = 25; // આ બદલી શકાય છે
+  const pi = 3.14; // આ બદલી શકાતું નથી
+
+● Data Types (ડેટાના પ્રકારો)
+- Definition: જાવાસ્ક્રિપ્ટમાં અલગ-અલગ પ્રકારની વેલ્યુને ઓળખવા માટેના ડેટા ટાઇપ્સ છે (જેમ કે dynamic typing).
+- Usage: અલગ અલગ પ્રકારની માહિતી જેવી કે લખાણ, નંબર કે સાચું-ખોટું સ્ટોર કરવા.
+- Syntax / Types:
+  Number (દા.ત. 10, 3.14), String (દા.ત. "Hello"), Boolean (true/false), Null, Undefined, Object, Symbol, BigInt.
+- Examples:
+  let name = "Amit"; // String
+  let isCoding = true; // Boolean
+  let score = 99.5; // Number
+
+● Loops: while and for (લૂપ્સ)
+- Definition: એક જ કોડ બ્લોકને વારંવાર ચલાવવા (repeat કરવા) માટે લૂપ વપરાય છે.
+- Usage: જ્યાં સુધી કોઈ શરત (condition) સાચી હોય ત્યાં સુધી સળંગ કામ કરવા માટે.
+- Syntax:
+  // For Loop
+  for (initialization; condition; step) {
+      // કોડ
+  }
+  // While Loop
+  while (condition) {
+      // કોડ
+  }
+- Examples:
+  // 1 થી 3 પ્રિન્ટ કરવા માટે For loop
+  for (let i = 1; i <= 3; i++) {
+      console.log(i);
+  }
+
+● Functions (ફંક્શન્સ)
+- Definition: એક સરખું કામ કરતા કોડનો સમૂહ જેને એક નામ આપીને પ્રોગ્રામમાં ગમે ત્યાં વાપરી શકાય.
+- Usage: કોડનું પુનરાવર્તન (repetition) અટકાવવા અને કોડને ઓર્ગેનાઇઝ કરવા.
+- Syntax:
+  function name(parameters) {
+      // કોડ બ્લોક
+      return value;
+  }
+- Examples:
+  function sayHello(user) {
+      return "Hello " + user;
+  }
+  let message = sayHello("Raj"); // "Hello Raj"
+
+● Arrow Functions (એરો ફંક્શન્સ)
+- Definition: રેગ્યુલર ફંક્શન લખવાની એક ટૂંકી અને આધુનિક રીત છે.
+- Usage: કોડ નાનો કરવા માટે, ખાસ કરીને સિંગલ-લાઈન ફંક્શન્સ માટે.
+- Syntax:
+  let func = (arg1, arg2) ? expression;
+- Examples:
+  let sum = (a, b) => a + b;
+  console.log(sum(5, 10)); // 15
+
+------------------------------------------------------------
+2. Objects & Code Quality (ઓબ્જેક્ટ્સ અને કોડ ક્વોલિટી)
+------------------------------------------------------------
+
+● Objects (ઓબ્જેક્ટ્સ)
+- Definition: કી-વેલ્યુ જોડીઓનો (key-value pairs) એક સંગ્રહ છે, જે જટિલ ડેટા સ્ટોર કરે છે.
+- Usage: કોઈ એક વસ્તુના અલગ-અલગ ગુણધર્મો (properties) એકસાથે રાખવા.
+- Syntax:
+  let user = {
+      key1: value1,
+      key2: value2
+  };
+- Examples:
+  let student = {
+      name: "Vijay",
+      age: 20
+  };
+  console.log(student.name); // Vijay
+
+● Object Methods, "this" (ઓબ્જેક્ટ મેથડ્સ અને "this")
+- Definition: ઓબ્જેક્ટની અંદર બનાવેલા ફંક્શનને મેથડ કહેવાય છે અને "this" કરંટ ઓબ્જેક્ટને દર્શાવે છે.
+- Usage: ઓબ્જેક્ટ પોતાની અંદરના ડેટાનો ઉપયોગ કરી શકે તે માટે.
+- Syntax:
+  let obj = {
+      methodName() {
+          // 'this' અહીં obj ને દર્શાવે છે
+      }
+  };
+- Examples:
+  let user = {
+      name: "Rahul",
+      greet() {
+          console.log("Hi, I am " + this.name);
+      }
+  };
+  user.greet(); // Hi, I am Rahul
+
+------------------------------------------------------------
+3. Data Types In-Depth (ડેટા પ્રકારો વિગતવાર)
+------------------------------------------------------------
+
+● Arrays (એરે)
+- Definition: એક કરતા વધુ વેલ્યુને ક્રમબદ્ધ લિસ્ટમાં સ્ટોર કરવા માટેનું સ્પેશિયલ ઓબ્જેક્ટ છે.
+- Usage: સમાન પ્રકારની વસ્તુઓનું લિસ્ટ (જેમ કે યુઝર્સ, પ્રોડક્ટ્સ) સાચવવા.
+- Syntax:
+  let arrayName = [item1, item2, ...];
+- Examples:
+  let fruits = ["Apple", "Banana", "Mango"];
+  console.log(fruits[0]); // Apple
+
+● Map and Set (મેપ અને સેટ)
+- Definition: Map એ કી-વેલ્યુ સ્ટોર છે જ્યાં કી કોઈ પણ ટાઈપની હોઈ શકે. Set એ અનન્ય (unique) વેલ્યુનો સંગ્રહ છે.
+- Usage: Map ડેટા મેપિંગ માટે અને Set ડુપ્લિકેટ વેલ્યુ દૂર રાખવા માટે.
+- Syntax:
+  let map = new Map();
+  let set = new Set();
+- Examples:
+  let uniqueIds = new Set();
+  uniqueIds.add(1);
+  uniqueIds.add(1); // આ ડુપ્લિકેટ છે, એટલે એડ નહીં થાય
+  console.log(uniqueIds.size); // 1
+
+● JSON methods, toJSON (જેસન મેથડ્સ)
+- Definition: ડેટા ટ્રાન્સફર કરવા માટે ઓબ્જેક્ટને સ્ટ્રિંગમાં અને સ્ટ્રિંગને ઓબ્જેક્ટમાં બદલવાની સિસ્ટમ.
+- Usage: સર્વર સાથે ડેટાની આપ-લે કરવા માટે.
+- Syntax:
+  JSON.stringify(object); // ઓબ્જેક્ટમાંથી સ્ટ્રિંગ
+  JSON.parse(string); // સ્ટ્રિંગમાંથી ઓબ્જેક્ટ
+- Examples:
+  let user = { name: "John" };
+  let jsonStr = JSON.stringify(user); // '{"name":"John"}'
+  let backToObj = JSON.parse(jsonStr); // { name: "John" }
+
+------------------------------------------------------------
+4. Advanced Working with Functions (ફંક્શન્સના એડવાન્સ્ડ ફીચર્સ)
+------------------------------------------------------------
+
+● Recursion and Stack (રિકર્ઝન)
+- Definition: જ્યારે કોઈ ફંક્શન પોતાની અંદરથી જ પોતાને ફરીથી કોલ કરે તેને રિકર્ઝન કહેવાય.
+- Usage: જટિલ અને એક સરખા ટાસ્કને નાના ભાગમાં વહેંચવા (જેમ કે ફેક્ટોરિયલ ગણવું).
+- Syntax:
+  function recFunc() {
+      if (condition) return; // Base case
+      recFunc(); // Recursive call
+  }
+- Examples:
+  function pow(x, n) {
+      if (n == 1) return x;
+      return x * pow(x, n - 1);
+  }
+  console.log(pow(2, 3)); // 8
+
+● Variable Scope, Closure (ક્લોઝર)
+- Definition: ક્લોઝર એટલે ફંક્શન પોતાના બહારના સ્કોપના વેરિયેબલ્સને યાદ રાખે છે, ભલે બહારનું ફંક્શન એક્ઝિક્યુટ થઈ ગયું હોય.
+- Usage: ડેટા પ્રાઇવસી રાખવા અને સ્ટેટ જાળવી રાખવા માટે.
+- Syntax:
+  અંદરનું ફંક્શન બહારના વેરિયેબલને એક્સેસ કરે છે.
+- Examples:
+  function makeCounter() {
+      let count = 0;
+      return function() {
+          return count++;
+      };
+  }
+  let counter = makeCounter();
+  console.log(counter()); // 0
+  console.log(counter()); // 1
+
+------------------------------------------------------------
+5. Classes & Prototypes (ક્લાસીસ અને પ્રોટોટાઇપ્સ)
+------------------------------------------------------------
+
+● Prototypal Inheritance (પ્રોટોટાઇપલ ઇનહેરિટન્સ)
+- Definition: જાવાસ્ક્રિપ્ટમાં એક ઓબ્જેક્ટ બીજા ઓબ્જેક્ટના ગુણધર્મો અને મેથડ્સ વારસામાં મેળવી શકે છે.
+- Usage: કોડ રિયુઝીબિલિટી વધારવા માટે.
+- Syntax:
+  childObj.__proto__ = parentObj;
+- Examples:
+  let animal = { eats: true };
+  let rabbit = { jumps: true };
+  rabbit.__proto__ = animal;
+  console.log(rabbit.eats); // true (વારસામાં મળ્યું)
+
+● Class Basic Syntax (ક્લાસ બેઝિક સિન્ટેક્સ)
+- Definition: ઑબ્જેક્ટ ઓરિએન્ટેડ પ્રોગ્રામિંગ (OOP) માટે ઑબ્જેક્ટ બનાવવાનું એક માળખું કે બ્લુપ્રિન્ટ છે.
+- Usage: એક સરખા ઘણા બધા ઓબ્જેક્ટ સરળતાથી ક્રિએટ કરવા.
+- Syntax:
+  class ClassName {
+      constructor(args) { ... }
+      methodName() { ... }
+  }
+- Examples:
+  class User {
+      constructor(name) {
+          this.name = name;
+      }
+      sayHi() {
+          console.log(this.name);
+      }
+  }
+  let user1 = new User("Anil");
+  user1.sayHi(); // Anil
+
+------------------------------------------------------------
+6. Promises & Async/Await (પ્રોમિસ અને અસિંક્રોનસ જાવાસ્ક્રિપ્ટ)
+------------------------------------------------------------
+
+● Callbacks (કોલબેક્સ)
+- Definition: એક ફંક્શન જે બીજા ફંક્શનની અંદર આર્ગ્યુમેન્ટ તરીકે પાસ કરવામાં આવે છે અને કોઈ ટાસ્ક પૂરો થયા પછી રન થાય છે.
+- Usage: અસિંક્રોનસ ઓપરેશન (જેમ કે ફાઇલ લોડ થવી) પૂરા થયા પછી કોડ રન કરવા.
+- Syntax:
+  function doHomework(subject, callback) { ... callback(); }
+- Examples:
+  function processData(cb) {
+      // ડેટા પ્રોસેસ થયા પછી
+      cb();
+  }
+  processData(() => console.log("Done!"));
+
+● Promise (પ્રોમિસ)
+- Definition: પ્રોમિસ એ કોઈ અસિંક્રોનસ ઓપરેશન ભવિષ્યમાં પૂરું થશે કે ફેઇલ થશે તેની ગેરંટી આપતું ઓબ્જેક્ટ છે.
+- Usage: Callback Hell થી બચવા અને ક્લીન અસિંક્રોનસ કોડ લખવા.
+- Syntax:
+  let promise = new Promise(function(resolve, reject) {
+      // કોડ
+  });
+- Examples:
+  let myPromise = new Promise((resolve, reject) => {
+      let success = true;
+      if(success) resolve("ડેટા મળી ગયો!");
+      else reject("ભૂલ આવી!");
+  });
+  myPromise.then(res => console.log(res)).catch(err => console.log(err));
+
+● Async/Await (અસિંક Async અને Await)
+- Definition: પ્રોમિસ સાથે કામ કરવાની વધુ સરળ અને સીધી (Synchronous જેવી દેખાતી) રીત છે.
+- Usage: અસિંક્રોનસ કોડને વાંચવામાં અને સમજવામાં એકદમ સરળ બનાવવા માટે.
+- Syntax:
+  async function funcName() {
+      let result = await promiseObject;
+  }
+- Examples:
+  async function fetchUser() {
+      let response = await fetch('https://api.github.com/users');
+      let data = await response.json();
+      console.log(data);
+  }
+
+------------------------------------------------------------
+7. Modules & Error Handling (મોડ્યુલ્સ અને એરર હેન્ડલિંગ)
+------------------------------------------------------------
+
+● Error Handling: try..catch (એરર હેન્ડલિંગ)
+- Definition: કોડમાં રનટાઇમ ભૂલ (error) આવે ત્યારે આખો પ્રોગ્રામ ક્રેશ થતો અટકાવવાની સિસ્ટમ છે.
+- Usage: ભૂલોને પકડીને યુઝરને સારો મેસેજ બતાવવા માટે.
+- Syntax:
+  try {
+      // કોડ જે ભૂલ કરી શકે
+  } catch (err) {
+      // ભૂલ આવે ત્યારે ચાલતો કોડ
+  }
+- Examples:
+  try {
+      lalala; // વેરિયેબલ ડિફાઇન નથી, એરર આવશે
+  } catch (error) {
+      console.log("ભૂલ પકડાઈ ગઈ!");
+  }
+
+● Modules: Export and Import (મોડ્યુલ્સ)
+- Definition: એક મોટી ફાઇલના કોડને નાના-નાના ટુકડા (ફાઇલો) માં વહેંચીને બીજી ફાઇલમાં વાપરવાની રીત.
+- Usage: કોડ મેનેજમેન્ટ સરળ બનાવવા માટે.
+- Syntax:
+  export const name = ... ; // ફાઇલ 1 માં
+  import { name } from './file.js'; // ફાઇલ 2 માં
+- Examples:
+  // math.js ફાઇલમાં
+  export function add(a, b) { return a + b; }
+  
+  // main.js ફાઇલમાં
+  import { add } from './math.js';
+  console.log(add(2, 3)); // 5
+============================================================

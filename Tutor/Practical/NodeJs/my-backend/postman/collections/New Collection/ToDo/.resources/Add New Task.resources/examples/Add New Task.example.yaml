@@ -1,0 +1,69 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:3000/api/task/create
+  method: POST
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: Learn PureJs
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: Learn PureJs
+        description: ""
+        disabled: false
+      - type: text
+        key: status
+        value: Pending
+        description: ""
+        disabled: false
+      - type: text
+        key: priority
+        value: High
+        description: ""
+        disabled: false
+      - type: text
+        key: dueDate
+        value: 2027-12-25
+        description: ""
+        disabled: false
+      - type: file
+        key: image
+        src:
+          - /C:/Users/Yash/Pictures/h1.jpg
+        description: ""
+        disabled: false
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "321"
+    ETag: W/"141-poTpiDOpVVc2R0+43X5sgNnYcXw"
+    Date: Thu, 17 Dec 2026 10:25:37 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Task created successfully",
+        "data": {
+          "title": "Learn PureJs",
+          "description": "Learn PureJs",
+          "status": "Pending",
+          "priority": "High",
+          "dueDate": "2027-12-25T00:00:00.000Z",
+          "image": "1797503137201.jpg",
+          "_id": "6b23b8a153a792091462f944",
+          "createdAt": "2026-12-17T10:25:37.206Z",
+          "updatedAt": "2026-12-17T10:25:37.206Z",
+          "__v": 0
+        }
+      }
+order: 1000

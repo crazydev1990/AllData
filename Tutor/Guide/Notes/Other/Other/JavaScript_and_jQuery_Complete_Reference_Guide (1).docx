@@ -1,0 +1,129 @@
+# JavaScript & jQuery Complete Learning Roadmap (Gujarati)
+## W3Schools, MDN, and JavaScript.info Comprehensive Guide
+
+---
+
+## 1. JavaScript Fundamentals & Built-Ins (જાવાસ્ક્રિપ્ટ પાયાના સિદ્ધાંતો)
+
+### What is JavaScript & History
+JavaScript એ એક **High-level, Dynamic, interpreted અને JIT (Just-In-Time) compiled** પ્રોગ્રામિંગ લેંગ્વેજ છે. 
+* તેની શોધ **1995 માં Brendan Eich** દ્વારા Netscape બ્રાઉઝર માટે કરવામાં આવી હતી.
+* **Initial Names:** શરૂઆતમાં તેનું નામ Mocha અને ત્યારબાદ LiveScript રાખવામાં આવ્યું હતું, જે પાછળથી માર્કેટીંગ પર્પસ માટે JavaScript બન્યું.
+* **ECMAScript:** જાવાસ્ક્રિપ્ટનું ઓફિશિયલ સ્ટાન્ડર્ડ જે નિયમો નક્કી કરે છે. ES6 (2015) તેનું સૌથી મોટું ક્રાંતિકારી અપડેટ હતું.
+
+### Compilation vs Interpretation & JIT
+* **Compiler:** આખો કોડ એકસાથે વાંચીને મશીન ફાઇલમાં ફેરવે છે.
+* **Interpreter:** કોડની એક-એક લાઇન વાંચીને રન કરે છે.
+* **JIT Compiler:** આધુનિક બ્રાઉઝર્સ (V8 એન્જિન) બંનેનું મિશ્રણ વાપરે છે, જે રન-ટાઇમ પર કોડને સુપર-ફાસ્ટ મશીન કોડમાં કમ્પાઇલ કરે છે.
+
+### Scope & Variables (var, let, const)
+* **Global Scope:** જે વેરિયેબલ આખા પ્રોગ્રામમાં ગમે ત્યાંથી એક્સેસ થઈ શકે.
+* **Function Scope:** `var` થી બનેલા વેરિયેબલ્સ ફક્ત તે ફંક્શનની અંદર જ મર્યાદિત રહે છે.
+* **Block Scope:** `let` અને `const` કરલી બ્રેકેટ `{ }` ની બહાર એક્સેસ થઈ શકતા નથી.
+* **Hoisting:** જાવાસ્ક્રિપ્ટ ડિક્લેરેશનને આપોઆપ સ્કોપમાં ટોચ પર લઈ જાય છે. `var` માં `undefined` મળે છે, જ્યારે `let/const` Temporal Dead Zone (TDZ) માં રહે છે.
+
+### Data Types (Primitive vs Reference)
+* **Primitive (Stack Memory):** String, Number, Boolean, Null, Undefined, BigInt, Symbol. આ ઇમ્મ્યુટેબલ છે અને Copy by Value થાય છે.
+* **Non-Primitive (Heap Memory):** Object, Array, Function. આ મ્યુટેબલ છે અને Copy by Reference થાય છે.
+
+### Advanced Built-Ins
+* **globalThis:** બ્રાઉઝર (`window`) અને Node.js (`global`) બંને એન્વાયરમેન્ટ માટે એક કોમન ગ્લોબલ ઓબ્જેક્ટ પ્રોપર્ટી.
+* **eval():** સ્ટ્રિંગ ફોર્મેટમાં લખેલા કોડને એક્ઝિક્યુટ કરવા માટે વપરાય છે (સેક્યુરિટી રિસ્કને કારણે વપરાશ ટાળવો).
+* **parseInt() & parseFloat():** સ્ટ્રિંગમાંથી નંબર અથવા ડેસિમલ નંબર અલગ કરવા માટે.
+
+---
+
+## 2. Operators, Control Flow & Collections
+
+### Equality & Operators
+* **Looze Equality (`==`):** ફક્ત ડેટાની વેલ્યુ સરખાવે છે, ટાઇપ નહીં.
+* **Strict Equality (`===`):** વેલ્યુ અને ડેટા ટાઇપ બંને સરખાવે છે.
+* **Nullish Coalescing (`??`):** જો ડાબી બાજુની વેલ્યુ `null` કે `undefined` હોય તો જ જમણી બાજુની ડિફોલ્ટ વેલ્યુ આપે છે.
+* **Optional Chaining (`?.`):** ઊંડા ઓબ્જેક્ટ પ્રોપર્ટી એક્સેસ કરતી વખતે જો વચ્ચે કોઈ ઓબ્જેક્ટ ન હોય તો ક્રેશ થવાને બદલે `undefined` આપે છે.
+
+### Iterations & Loops
+* `for`, `while`, `do-while` પરંપરાગત લૂપ્સ છે.
+* `for...in`: ઓબ્જેક્ટની બધી પ્રોપર્ટીઝ (Keys) પર લૂપ ફેરવવા માટે.
+* `for...of`: એરે અથવા ઇટરેબલ ઓબ્જેક્ટ્સની વેલ્યુ સીધી મેળવવા માટે.
+
+### Advanced Collections
+* **Map:** કી-વેલ્યુ જોડી સ્ટોર કરે છે જ્યાં કી તરીકે કોઈ પણ ડેટા ટાઇપ (ઓબ્જેક્ટ પણ) વાપરી શકાય.
+* **Set:** ફક્ત યુનિક (અલગ-અલગ) વેલ્યુઝનું કલેક્શન સ્ટોર કરે છે. ડુપ્લિકેટ વેલ્યુ એલાઉ કરતું નથી.
+* **WeakMap & WeakSet:** ઓબ્જેક્ટ્સને નબળા રેફરન્સ તરીકે સ્ટોર કરે છે, જેથી ગાર્બેજ કલેક્ટર તેને મેમરીમાંથી આપોઆપ સાફ કરી શકે.
+
+---
+
+## 3. Advanced Functions & OOP (Classes)
+
+### Advanced Function Concepts
+* **Arrow Functions:** ટૂંકી સિન્ટેક્સ અને લેક્સિકલ `this` પ્રોપર્ટી ધરાવે છે (પોતાનું `this` હોતું નથી).
+* **Rest Parameters (`...args`):** અનિશ્ચિત આર્ગ્યુમેન્ટ્સને એરેમાં ભેગી કરે છે.
+* **Spread Syntax (`...arr`):** એરે કે ઓબ્જેક્ટના એલિમેન્ટ્સને છૂટા પાડે છે.
+* **Closure (ક્લોઝર):** અંદરનું ફંક્શન તેના બહારના ફંક્શનના વેરિયેબલ્સને બહારનું ફંક્શન પૂરું થયા પછી પણ યાદ રાખે છે.
+* **Currying:** એક ફંક્શન જે એક સમયે એક જ આર્ગ્યુમેન્ટ લે છે અને નવું ફંક્શન રીટર્ન કરે છે જ્યાં સુધી બધી આર્ગ્યુમેન્ટ ન મળે.
+
+### Object-Oriented Programming (OOP)
+* **Prototypal Inheritance:** જાવાસ્ક્રિપ્ટમાં દરેક ઓબ્જેક્ટ પાસે એક છુપો પ્રોટોટાઇપ ઓબ્જેક્ટ હોય છે જેની મેથડ્સ તે ઇનહેરિટ કરે છે.
+* **ES6 Classes:** ક્લાસ પદ્ધતિ જે પડદા પાછળ પ્રોટોટાઇપ બેઝ્ડ જ છે.
+* **Private Elements (`#`):** ક્લાસની અંદર પ્રોપર્ટીની આગળ `#` લગાવવાથી તે ક્લાસની બહાર એક્સેસ થઈ શકતી નથી.
+* **Static:** `static` કીવર્ડથી બનેલી મેથડ ક્લાસના ઓબ્જેક્ટ વગર સીધી ક્લાસના નામથી કોલ થાય છે.
+
+---
+
+## 4. Asynchronous JS & Runtime Internals
+
+### Asynchronous Flow
+* **Promises:** અસિંક્રોનસ ઓપરેશનની છેલ્લી સ્થિતિ (Pending, Fulfilled, Rejected) દર્શાવતો ઓબ્જેક્ટ.
+* **Async/Await:** પ્રોમિસીસ સાથે સાદા સિંક્રોનસ કોડની જેમ કામ કરવાની આધુનિક અને સ્વચ્છ રીત.
+
+### Runtime Internals & Event Loop
+* **Call Stack:** જ્યાં કરન્ટ એક્ઝિક્યુટ થતો કોડ લાઇન-બાય-લાઇન મેનેજ થાય છે (LIFO).
+* **Web APIs / Node Background:** ટાઈમર કે નેટવર્ક રિકવેસ્ટ જેવા કામો બ્રાઉઝર બેકગ્રાઉન્ડમાં થાય છે.
+* **Task Queue (Macrotasks):** `setTimeout` અને `setInterval` ના કૉલબેક્સ અહીં લાઈનમાં ઊભા રહે છે.
+* **Microtask Queue:** `Promise` અને `MutationObserver` ના કૉલબેક્સ અહીં લાઈનમાં ઊભા રહે છે. **આને ટાસ્ક ક્યુ કરતાં વધુ પ્રાયોરિટી મળે છે.**
+* **Event Loop:** જ્યારે Call Stack ખાલી થાય ત્યારે પહેલા Microtask Queue અને પછી Task Queue માંથી કૉલબેક ઉપાડીને સ્ટેકમાં મોકલે છે.
+
+---
+
+## 5. Browser DOM & Web APIs
+
+### DOM & Events
+* **DOM (Document Object Model):** HTML પેજનું ઓબ્જેક્ટ ટ્રી સ્ટ્રક્ચર.
+* **Event Bubbling:** ઇવેન્ટ સૌથી અંદરના એલિમેન્ટથી શરૂ થઈને બહારના પિતા (Parent) તરફ ઉપર જાય છે.
+* **Event Capturing:** ઇવેન્ટ સૌથી બહારથી શરૂ થઈને છેક અંદરના ટાર્ગેટ સુધી નીચે આવે છે.
+* **Event Delegation:** પેરન્ટ એલિમેન્ટ પર એક જ ઇવેન્ટ લિસનર લગાવીને બધા ચાઇલ્ડ એલિમેન્ટ્સની ઇવેન્ટ હેન્ડલ કરવાની સ્માર્ટ રીત.
+
+### Web Storage
+* **localStorage:** બ્રાઉઝર બંધ થયા પછી પણ ડેટા કાયમ માટે સચવાય છે.
+* **sessionStorage:** ડેટા ફક્ત ટેબ ખુલ્લી હોય ત્યાં સુધી જ સચવાય છે, ટેબ બંધ થતાં ડીલીટ થાય છે.
+
+---
+
+## 6. jQuery Framework (જેક્વેરી કમ્પ્લીટ ગાઇડ)
+
+### Introduction to jQuery
+* **jQuery શું છે?** તે એક ફાસ્ટ, લાઈટવેઈટ અને અત્યંત લોકપ્રિય જાવાસ્ક્રિપ્ટ લાઇબ્રેરી છે. 
+* તેનો મુખ્ય મંત્ર **"Write less, do more"** છે. તે DOM મેનિપ્યુલેશન અને AJAX ને ખૂબ સરળ બનાવે છે.
+* **`$(document).ready()`**: આ ફંક્શન સુનિશ્ચિત કરે છે કે તમારો jQuery કોડ ત્યારે જ રન થાય જ્યારે આખું HTML પેજ સંપૂર્ણ લોડ થઈ જાય.
+
+### jQuery Selectors & DOM Manipulation
+* **Selectors:** CSS ની જેમ જ એલિમેન્ટ પકડવા માટે `$("p")` (ટેગ), `$(".myClass")` (ક્લાસ), અને `$("#myId")` (આઈડી) વપરાય છે.
+* **Content:** `.text()`, `.html()`, અને `.val()` નો ઉપયોગ ડેટા મેળવવા અથવા સેટ કરવા માટે થાય છે.
+* **Attributes:** `.attr("src", "new.jpg")` થી એટ્રિબ્યુટ્સ બદલી શકાય છે.
+* **CSS Classes:** `.addClass()`, `.removeClass()`, અને `.toggleClass()` થી સહેલાઇથી ડિઝાઈન બદલાય છે.
+
+### jQuery Effects & Animations
+* **Hide/Show:** `.hide()`, `.show()`, અને `.toggle()`.
+* **Fading:** `.fadeIn()`, `.fadeOut()`, `.fadeToggle()`, અને `.fadeTo()`.
+* **Sliding:** `.slideDown()`, `.slideUp()`, અને `.slideToggle()`.
+* **Animate:** `.animate({left: '250px', opacity: '0.5'})` કસ્ટમ એનિમેશન માટે.
+
+### jQuery Events & AJAX
+* **Events:** સાદા જાવાસ્ક્રિપ્ટના લિસનરને બદલે `.on("click", function())` અથવા સીધું `.click(function())` વપરાય છે.
+* **AJAX (Asynchronous Network Requests):**
+  * `$.get(url, callback)`: સર્વરમાંથી ડેટા મેળવવા.
+  * `$.post(url, data, callback)`: સર્વર પર ડેટા મોકલવા.
+  * `$.ajax()`: મોસ્ટ પાવરફુલ ફંક્શન જ્યાં બધી જ કસ્ટમ કન્ફિગરેશન (Method, Headers, Data) એકસાથે સેટ કરી શકાય છે.
+
+---
+*Footnote: This is for informational purposes only. For medical advice or diagnosis, consult a professional. AI responses may include mistakes.*

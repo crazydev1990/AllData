@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Toggle Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            background-color: #f4f4f9;
+        }
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: lightgray;
+            margin: 20px auto;
+            border-radius: 10px;
+            transition: background-color 0.3s ease;
+        }
+        .active {
+            background-color: #4CAF50;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #008CBA;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <script>
+        const box = document.createElement("div");
+        box.classList.add("box");
+
+        const btn = document.createElement("button");
+        btn.textContent = "Toggle Color";
+
+        btn.addEventListener("click", () => {
+            box.classList.toggle("active");
+        });
+
+        document.body.appendChild(box);
+        document.body.appendChild(btn);
+    </script>
+
+</body>
+</html>

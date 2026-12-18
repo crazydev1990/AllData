@@ -1,0 +1,92 @@
+[
+  {
+    "name": { "common": "Barbados", "official": "Barbados" },
+    "capital": ["Bridgetown"],
+    "region": "Americas",
+    "subregion": "Caribbean",
+    "population": 287371,
+    "area": 430.0,
+    "flags": { "png": "https://flagcdn.com" },
+    "independent": true
+  },
+  {
+    "name": { "common": "Réunion", "official": "Réunion Island" },
+    "capital": ["Saint-Denis"],
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "population": 840974,
+    "area": 2511.0,
+    "flags": { "png": "https://flagcdn.com" },
+    "independent": false
+  },
+  {
+    "name": { "common": "Suriname", "official": "Republic of Suriname" },
+    "capital": ["Paramaribo"],
+    "region": "Americas",
+    "subregion": "South America",
+    "population": 586634,
+    "area": 163820.0,
+    "flags": { "png": "https://flagcdn.com" },
+    "independent": true
+  },
+  {
+    "name": { "common": "Germany", "official": "Federal Republic of Germany" },
+    "capital": ["Berlin"],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "population": 83240525,
+    "area": 357114.0,
+    "flags": { "png": "https://flagcdn.com" },
+    "independent": true
+  },
+  {
+    "name": { "common": "India", "official": "Republic of India" },
+    "capital": ["New Delhi"],
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "population": 1380004385,
+    "area": 3287590.0,
+    "flags": { "png": "https://flagcdn.com" },
+    "independent": true
+  },
+  {
+    "name": { "common": "Egypt", "official": "Arab Republic of Egypt" },
+    "capital": ["Cairo"],
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "population": 102334403,
+    "area": 1002450.0,
+    "flags": { "png": "https://flagcdn.com" },
+    "independent": true
+  },
+  {
+    "name": { "common": "Japan", "official": "Japan" },
+    "capital": ["Tokyo"],
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "population": 125836021,
+    "area": 377930.0,
+    "flags": { "png": "https://flagcdn.com" },
+    "independent": true
+  },
+  {
+    "name": { "common": "France", "official": "French Republic" },
+    "capital": ["Paris"],
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "population": 67391582,
+    "area": 551695.0,
+    "flags": { "png": "https://flagcdn.com" },
+    "independent": true
+  },
+  {
+    "name": { "common": "Nigeria", "official": "Federal Republic of Nigeria" },
+    "capital": ["Abuja"],
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "population": 206139587,
+    "area": 923768.0,
+    "flags": { "png": "https://flagcdn.com" },
+    "independent": true
+  }
+]

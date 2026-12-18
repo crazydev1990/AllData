@@ -1,0 +1,9 @@
+
+# Local ZIP files
+demo289498.zip
+
+# Temporary Drive Upload files
+**/.tmp.driveupload/
+
+# Generated search index
+tech-3d-library/public/searchIndex.json

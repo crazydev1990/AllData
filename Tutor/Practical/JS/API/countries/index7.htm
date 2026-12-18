@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listeners Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f9; }
+        .box { background: white; padding: 20px; margin-bottom: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .hover-effect { width: 150px; height: 50px; background-color: lightgray; display: flex; align-items: center; justify-content: center; font-weight: bold; transition: all 0.3s; }
+        .hover-active { background-color: purple; color: white; }
+        button, input[type="submit"] { padding: 8px 12px; cursor: pointer; }
+        input[type="text"] { padding: 8px; width: 250px; }
+    </style>
+</head>
+<body>
+
+    <!-- 1. CLICK EVENT -->
+    <div class="box">
+        <h3>1. Mouse Click Event</h3>
+        <button id="btn-click">Click Me</button>
+        <p id="click-msg"></p>
+    </div>
+
+    <!-- 2. MOUSEOVER & MOUSEOUT EVENT -->
+    <div class="box">
+        <h3>2. Mouse Over Event (Hover)</h3>
+        <div id="hover-box" class="hover-effect">Hover On Me</div>
+    </div>
+
+    <!-- 3. INPUT EVENT (Keyboard) -->
+    <div class="box">
+        <h3>3. Keyboard Input Event (Live Typing)</h3>
+        <input type="text" id="text-input" placeholder="Type something here...">
+        <p><strong>Live Preview:</strong> <span id="input-msg"></span></p>
+    </div>
+
+    <!-- 4. SUBMIT EVENT (Form) -->
+    <div class="box">
+        <h3>4. Form Submit Event</h3>
+        <form id="my-form">
+            <input type="text" id="form-username" placeholder="Enter username" required>
+            <input type="submit" value="Submit Form">
+        </form>
+        <p id="form-msg" style="color: green; font-weight: bold;"></p>
+    </div>
+
+    <script>
+        // 1. CLICK EVENT
+        const clickBtn = document.getElementById("btn-click");
+        const clickMsg = document.getElementById("click-msg");
+
+        clickBtn.addEventListener("click", () => {
+            clickMsg.textContent = "Button was clicked!";
+        });
+
+        // 2. MOUSEOVER & MOUSEOUT EVENT (Mouse hover)
+        const hoverBox = document.getElementById("hover-box");
+
+        hoverBox.addEventListener("mouseover", () => {
+            hoverBox.classList.add("hover-active");
+            hoverBox.textContent = "Thank You!";
+        });
+
+        hoverBox.addEventListener("mouseout", () => {
+            hoverBox.classList.remove("hover-active");
+            hoverBox.textContent = "Hover On Me";
+        });
+
+        // 3. INPUT EVENT (Live typing tracking)
+        const textInput = document.getElementById("text-input");
+        const inputMsg = document.getElementById("input-msg");
+
+        textInput.addEventListener("input", (event) => {
+            inputMsg.textContent = event.target.value;
+        });
+
+        // 4. SUBMIT EVENT (Form prevent default)
+        const myForm = document.getElementById("my-form");
+        const formUsername = document.getElementById("form-username");
+        const formMsg = document.getElementById("form-msg");
+
+        myForm.addEventListener("submit", (event) => {
+            event.preventDefault(); 
+            formMsg.textContent = "Form submitted! Welcome, " + formUsername.value;
+        });
+    </script>
+</body>
+</html>

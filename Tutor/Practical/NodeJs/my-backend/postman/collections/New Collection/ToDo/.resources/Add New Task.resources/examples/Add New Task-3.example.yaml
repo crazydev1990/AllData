@@ -1,0 +1,70 @@
+$kind: http-example
+name: Add New Task
+request:
+  url: http://127.0.0.1:3000/api/task/create
+  method: POST
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: Learn AngularJs
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: Learn AngularJs
+        description: ""
+        disabled: false
+      - type: text
+        key: status
+        value: Completed
+        description: ""
+        disabled: false
+      - type: text
+        key: priority
+        value: Low
+        description: ""
+        disabled: false
+      - type: text
+        key: dueDate
+        value: 2027-12-25
+        description: ""
+        disabled: false
+      - type: file
+        key: image
+        src:
+          - /C:/Users/Yash/Pictures/download.jpg
+        description: ""
+        disabled: false
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "328"
+    ETag: W/"148-rNb58ZeCOoyt8wSave1whOzHCqg"
+    Date: Thu, 17 Dec 2026 10:30:24 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Task created successfully",
+        "data": {
+          "title": "Learn AngularJs",
+          "description": "Learn AngularJs",
+          "status": "Completed",
+          "priority": "Low",
+          "dueDate": "2027-12-25T00:00:00.000Z",
+          "image": "1797503424044.jpg",
+          "_id": "6b23b9c053a792091462f947",
+          "createdAt": "2026-12-17T10:30:24.049Z",
+          "updatedAt": "2026-12-17T10:30:24.049Z",
+          "__v": 0
+        }
+      }
+order: 4000

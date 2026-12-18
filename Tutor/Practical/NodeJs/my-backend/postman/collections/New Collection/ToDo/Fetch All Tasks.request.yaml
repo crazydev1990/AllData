@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://localhost:3000/api/task
+method: GET
+examples: .resources/Fetch All Tasks.resources/examples
+order: 2000

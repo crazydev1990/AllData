@@ -1,0 +1,33 @@
+# Temporary upload folders
+**/.tmp.driveupload/
+
+# Git backup folders
+**/.git-backup/
+
+# Dependencies and generated files
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+**/.vite/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+# Temporary Google Drive uploads
+.tmp.driveupload/
+**/.tmp.driveupload/
+
+# Local backup bundle
+React-before-history-cleanup.bundle
+
+# Generated build output
+**/dist/
+
+# Local backup repository - do not upload
+/demo-backup/
+# Environment files - never upload secrets
+**/.env
+**/.env.*
+!**/.env.example

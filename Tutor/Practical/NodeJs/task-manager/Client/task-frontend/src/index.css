@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #222;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+img{
+  height: 100px !important;
+  width: 100px !important;
+}
+.task-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 20px;
+  padding: 20px;
+  border:2px solid #ccc;
+  background-color: #007bff;
+}
+.task-card{
+  border:2px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  background: #7e0a70;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  color:aliceblue;
+}
+a{
+  text-decoration: none;
+  color: #222;
+  background-color: antiquewhite;
+  padding: 5px;
+  border-radius: 5px;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  /* display: block; */
+  margin: 10px auto;
+  width: 100px;
+  height: 30px;
+  line-height: 30px;
+  gap: 15px;
+}
+.view-btn,.edit-btn{
+  text-decoration: none;
+  color: #222;
+  background-color: antiquewhite;
+  padding: 5px;
+  border-radius: 5px;
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  /* display: block; */
+  margin: 10px auto;
+  width: 100px;
+  height: 30px;
+  line-height: 30px;
+  gap: 15px;
+}
+.delete-btn{
+  background-color: blueviolet;
+  color: #fff;
+  padding: 4px;
+  text-align: center;
+  border-radius: 5px;
+}
+.delete-btn:hover{
+  background-color: #e1ff00;
+}
+.view-btn,.edit-btn,.delete-btn{
+  margin: 5px;
+}
+a:hover{
+  background-color: #e1ff00;
+  color: #fff
+}
+a:hover{
+  color: #007bff;
+}
+a:active{
+  color: #007bff;
+}
+a:visited{
+  color: #007bff;
+}
+a:focus{
+  color: #007bff;
+}
+a:link{
+  color: #007bff;
+}
+a:target{
+  color: #007bff;
+}
+a.add-btn {
+    background-color: #161a19;
+}
+a.add-btn:nth-child(2){
+  display: none;
+}
+a.add-btn:hover{
+  background-color: #e1ff00;
+}
+.task-card * {
+    color: #eee !important;
+}
+a.view-btn, a.edit-btn {
+    background: #171518 !important;
+    vertical-align: text-top !important;
+}
+.form-container {
+    border: 2px solid #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    background: #7e0a70;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: aliceblue;
+}
+.task-form,label,h2,h3,h1{
+  color:#f4f6f9 !important;
+}

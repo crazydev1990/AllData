@@ -1,0 +1,23 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:3000/api/task/delete/6b23b9f053a792091462f948
+  method: DELETE
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "39"
+    ETag: W/"27-urf4l4W7aUjEqcMghGgrIBDtf0M"
+    Date: Thu, 17 Dec 2026 10:50:28 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Task deleted successfully"
+      }
+order: 1000

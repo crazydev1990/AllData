@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Traversal</title>
+</head>
+<body>
+
+    <div id="parent-box">
+        <p id="first-child">Child 1</p>
+        <p id="second-child">Child 2</p>
+    </div>
+
+    <script>
+        const child1 = document.getElementById("first-child");
+        const parent = document.getElementById("parent-box");
+
+        const upperParent = child1.parentElement;
+        console.log("Parent ID:", upperParent.id);
+
+        const nextBrother = child1.nextElementSibling;
+        console.log("Next Sibling Text:", nextBrother.textContent);
+
+        const prevBrother = nextBrother.previousElementSibling;
+        console.log("Previous Sibling Text:", prevBrother.textContent);
+
+        const allChildren = parent.children;
+        console.log("Total Children:", allChildren.length);
+
+        const firstInList = parent.firstElementChild;
+        console.log("First Child Text:", firstInList.textContent);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,215 @@
+================================================================================
+JAVASCRIPT ULTIMATE NINJA GUIDE: NOVICE TO NINJA MASTER TEXTBOOK
+================================================================================
+આ માર્ગદર્શિકા W3Schools, JavaScript.info, અને MDN Web Docs ના તમામ વિષયોને આવરી લે છે.
+
+--------------------------------------------------------------------------------
+સેક્શન ૧: JAVASCRIPT ARCHITECTURE & FUNDAMENTALS (પરિચય અને મૂળભૂત પાયો)
+--------------------------------------------------------------------------------
+1.1 JavaScript Engine, JIT Compilation, Specifications & Environment Setup
+- વ્યાખ્યા (Definition): જાવાસ્ક્રિપ્ટ એ એક હળવી, જસ્ટ-ઇન-ટાઇમ (JIT) કમ્પાઇલ થતી, ફર્સ્ટ-ક્લાસ ફંક્શન્સ ધરાવતી સિંગલ-થ્રેડેડ ડાયનેમિક ભાષા છે.
+- ઉપયોગ (Usage): વેબ બ્રાઉઝર્સને ઇન્ટરેક્ટિવ બનાવવા અને Node.js એન્વાયરમેન્ટમાં સર્વર-સાઇડ સ્ક્રિપ્ટિંગ કરવા.
+- સિન્ટેક્સ (Syntax): console.log(data);
+- કોડ ઉદાહરણ (Code Example):
+  console.log("JavaScript Engine is active and running via V8/SpiderMonkey.");
+
+1.2 Strict Mode ("use strict")
+- વ્યાખ્યા: મોર્ડન જાવાસ્ક્રિપ્ટમાં ભૂલો અટકાવવા અને કડક નિયમો લાગુ કરવા માટેનો ડાયરેક્ટિવ છે.
+- ઉપયોગ: અજાણતા ગ્લોબલ વેરિયેબલ ડિક્લેરેશન રોકવા અને સાયલન્ટ બગ્સને એરર્સમાં ફેરવવા.
+- સિન્ટેક્સ: "use strict";
+- કોડ ઉદાહરણ:
+  "use strict";
+  try {
+    wrongAssignment = 42; // Throws ReferenceError because let/const/var is missing
+  } catch (err) {
+    console.log("Strict Mode Active: " + err.message);
+  }
+
+1.3 Variables, Block Scoping & Hoisting (let, const, var)
+- વ્યાખ્યા: ડેટા સંગ્રહિત કરવા માટેના કન્ટેનર્સ છે. let અને const બ્લોક-સ્કોપ્ડ છે, જ્યારે var ફંક્શન-સ્કોપ્ડ છે.
+- ઉપયોગ: પ્રોગ્રામ દરમિયાન ડેટા સ્ટોરેજ અને ડેટા મ્યુટેશન પ્રોટેક્શન માટે.
+- સિન્ટેક્સ: let variableName = value; const constantName = value;
+- કોડ ઉદાહરણ:
+  const API_KEY = "XYZ123";
+  let userAge = 25;
+  if (true) {
+    let blockOnly = "Hidden";
+    var visibleOutside = "Leaked";
+  }
+  console.log(visibleOutside); // "Leaked" works due to function scoping
+
+1.4 Universal Data Types & Coercion (Implicit & Explicit Type Casting)
+- વ્યાખ્યા: જાવાસ્ક્રિપ્ટમાં 8 ડેટા ટાઇપ છે (Number, BigInt, String, Boolean, null, undefined, Object, Symbol).
+- ઉપયોગ: ડેટાના પ્રકારો સાથે ગણતરી અને કન્વર્ઝન કરવા.
+- સિન્ટેક્સ: typeof value;
+- કોડ ઉદાહરણ:
+  console.log(typeof 42n); // "bigint"
+  console.log("5" - 2);   // 3 (Implicit Coercion)
+  console.log(Number("10") + 5); // 15 (Explicit Casting)
+
+1.5 Advanced Structural Comparisons (== vs ===, Object.is)
+- વ્યાખ્યા: '==' માત્ર વેલ્યુ સરખાવે છે (Type Coercion સાથે), જ્યારે '===' વેલ્યુ અને ડેટા ટાઇપ બંને કડક રીતે ચેક કરે છે.
+- ઉપયોગ: પ્રોગ્રામિંગમાં સચોટ અને બગ-મુક્ત શરતો (Conditions) ચકાસવા.
+- સિન્ટેક્સ: val1 === val2
+- કોડ ઉદાહરણ:
+  console.log(0 == false);  // true
+  console.log(0 === false); // false
+  console.log(Object.is(NaN, NaN)); // true
+
+1.6 Nullish Coalescing Operator (??) & Logical Assignments
+- વ્યાખ્યા: '??' ઓપરેટર માત્ર ત્યારે જ જમણી બાજુની વેલ્યુ આપે છે જો ડાબી બાજુની વેલ્યુ null અથવા undefined હોય.
+- ઉપયોગ: 0 અથવા ખાલી સ્ટ્રીંગ ("") ને ફાલ્સી વેલ્યુ ગણીને સ્કીપ થતા અટકાવવા અને ડિફોલ્ટ વેલ્યુ સેટ કરવા.
+- સિન્ટેક્સ: let result = value ?? defaultValue;
+- કોડ ઉદાહરણ:
+  let clicks = 0;
+  let finalClicks = clicks ?? 10; // Returns 0 (Valid number)
+  let logicalOrClicks = clicks || 10; // Returns 10 (Because 0 is falsy for ||)
+  console.log(finalClicks, logicalOrClicks); // 0, 10
+
+--------------------------------------------------------------------------------
+સેક્શન ૨: OBJECTS, MEMORY MANAGEMENT & FUNCTIONAL STRUCTURES
+--------------------------------------------------------------------------------
+2.1 Objects Architecture, Methods, and Contextual 'this'
+- વ્યાખ્યા: ઓબ્જેક્ટ એ કી-વેલ્યુ જોડીઓનું કલેક્શન છે. 'this' કીવર્ડ એ રન-ટાઇમ કન્ટેક્સ્ટ પર આધાર રાખે છે કે ફંક્શન કોણે કોલ કર્યું છે.
+- ઉપયોગ: રીઅલ-વર્લ્ડ એન્ટિટીઝ અને પ્રોજેક્ટ ડેટા સ્ટ્રક્ચર્સ મોડલ કરવા.
+- સિન્ટેક્સ: let obj = { key: value };
+- કોડ ઉદાહરણ:
+  let account = {
+    holder: "Ninja",
+    balance: 5000,
+    showBalance() {
+      return this.holder + " has " + this.balance + " USD.";
+    }
+  };
+  console.log(account.showBalance());
+
+2.2 Deep vs Shallow Copying & Structured Clone API
+- વ્યાખ્યા: શેલો કોપી માત્ર પ્રોપર્ટી રેફરન્સ કોપી કરે છે, જ્યારે ડીપ કોપી આખા ઓબ્જેક્ટને નવી મેમરી લોકેશન પર સંપૂર્ણ સ્વતંત્ર રીતે કોપી કરે છે.
+- ઉપયોગ: નેસ્ટેડ ઓબ્જેક્ટ ડેટાને ઓરિજિનલ ઓબ્જેક્ટ બગાડ્યા વિના મોડિફાય કરવા.
+- સિન્ટેક્સ: structuredClone(object);
+- કોડ ઉદાહરણ:
+  let userObj = { name: "Raj", meta: { rank: 1 } };
+  let copiedObj = structuredClone(userObj);
+  copiedObj.meta.rank = 99;
+  console.log(userObj.meta.rank); // 1 (Original is preserved and safe!)
+
+2.3 Optional Chaining (?.) & Property Descriptor Configurations
+- વ્યાખ્યા: '?.' પ્રોપર્ટી ગેરહાજર હોય તો પ્રોગ્રામ ક્રેશ કરવાને બદલે undefined આપે છે. Object.defineProperty પ્રોપર્ટી ફ્લેગ્સ લોક કરે છે.
+- ઉપયોગ: પ્રોગ્રામ સેફ્ટી અને ઓબ્જેક્ટ પ્રોપર્ટીઝને Read-Only બનાવવા.
+- સિન્ટેક્સ: object?.property?.nestedProperty
+- કોડ ઉદાહરણ:
+  let laptop = { brand: "Dell" };
+  console.log(laptop?.specs?.ram); // undefined (No crash!)
+  Object.defineProperty(laptop, "brand", { writable: false });
+  laptop.brand = "Apple"; // Fails silently, value remains "Dell"
+
+2.4 Advanced Array Mechanics & Functional Pipe Methods (map, filter, reduce)
+- વ્યાખ્યા: map, filter, અને reduce એ એરે પર લૂપ્સ વગર ઇમ્યુટેબલ અને ચેઇન-બેઝ્ડ ગણતરીઓ કરવાની મેથડ્સ છે.
+- ઉપયોગ: મોટો ડેટા ફિલ્ટર અને મોડિફાય કરવા.
+- સિન્ટેક્સ: array.filter(fn).map(fn).reduce(fn, init);
+- કોડ ઉદાહરણ:
+  let prices = [100, 250, 400, 600];
+  let highPrices = prices.filter(p => p > 200).map(p => p - 50);
+  let totalSum = highPrices.reduce((sum, curr) => sum + curr, 0);
+  console.log(totalSum); // 1050
+
+2.5 Closures Internals & Garbage Collection Mechanics
+- વ્યાખ્યા: ક્લોઝર એટલે જ્યારે કોઈ ઇનર ફંક્શન તેના આઉટર સ્કોપના વેરિયેબલ્સને હંમેશાં મેમરીમાં યાદ રાખે છે.
+- ઉપયોગ: ઓબ્જેક્ટ પ્રાઇવસી અને સ્ટેટ કેપ્ચર કરવા.
+- સિન્ટેક્સ: ફંક્શનની અંદર ફંક્શન રિટર્ન કરવું.
+- કોડ ઉદાહરણ:
+  function createSecretVault() {
+    let code = "SECRET_123";
+    return function() { return code; };
+  }
+  let getSecret = createSecretVault();
+  console.log(getSecret()); // "SECRET_123" (code is still accessible in memory)
+
+--------------------------------------------------------------------------------
+સેક્શન ૩: PROTOTYPES, CLASSES & ASYNC PATTERNS
+--------------------------------------------------------------------------------
+3.1 Prototypal Inheritance and Native Prototypes
+- વ્યાખ્યા: જાવાસ્ક્રિપ્ટમાં એક ઓબ્જેક્ટ બીજા ઓબ્જેક્ટની પ્રોપર્ટીઝ અને મેથડ્સ વારસામાં મેળવે છે તેને પ્રોટોટાઇપલ ઇનહેરિટન્સ કહેવાય.
+- ઉપયોગ: મેમરી બચાવવા અને ગ્લોબલ મેથડ્સ શેર કરવા.
+- સિન્ટેક્સ: Object.create(prototypeObject);
+- કોડ ઉદાહરણ:
+  let machine = { turnsOn: true };
+  let robot = Object.create(machine);
+  robot.speaks = true;
+  console.log(robot.turnsOn); // true (Inherited from machine prototype)
+
+3.2 Classes, Custom Constructors & Private Properties (#)
+- વ્યાખ્યા: ક્લાસીસ એ પ્રોટોટાઇપ બેઝ્ડ ઓબ્જેક્ટ બનાવવાનું માળખું છે. '#' ચિન્હ પ્રોપર્ટીઝને એકદમ પ્રાઇવેટ બનાવે છે.
+- ઉપયોગ: કડક ઓબ્જેક્ટ-ઓરિએન્ટેડ પ્રોગ્રામિંગ (OOP) અને ડેટા હાઇડિંગ માટે.
+- સિન્ટેક્સ: class Name { #privateVar; constructor() {} }
+- કોડ ઉદાહરણ:
+  class Vault {
+    #pinCode = 5544;
+    constructor(owner) { this.owner = owner; }
+    checkPin() { return "Access Verified for " + this.owner; }
+  }
+  let v = new Vault("Ankit");
+  console.log(v.owner); // "Ankit"
+  // console.log(v.#pinCode); // SyntaxError (Perfect Encapsulation)
+
+3.3 Promises Lifecycle, Chains, Chaining Methods & Async/Await Paradigms
+- વ્યાખ્યા: પ્રોમિસ એ ફ્યુચર ઓપરેશનની સ્ટેટ (Pending, Fulfilled, Rejected) સંભાળતો ઓબ્જેક્ટ છે. async/await તેની સૌથી મોર્ડન અને સુંદર સિન્ટેક્સ છે.
+- ઉપયોગ: નેટવર્ક કૉલ્સ અને નોન-બ્લોકિંગ ટાસ્ક હેન્ડલ કરવા.
+- સિન્ટેક્સ: async function f() { let res = await promise; }
+- કોડ ઉદાહરણ:
+  const fetchMockToken = () => new Promise(res => setTimeout(() => res("TOKEN_OK"), 100));
+  async function runSystem() {
+    console.log("Loading...");
+    let token = await fetchMockToken();
+    console.log("Status: " + token);
+  }
+  runSystem();
+
+--------------------------------------------------------------------------------
+સેક્શન ૪: BROWSER ENVIRONMENT, DOM MECHANICS & WEB APIS
+--------------------------------------------------------------------------------
+4.1 Advanced DOM Querying and Structural Navigation
+- વ્યાખ્યા: DOM (Document Object Model) એ વેબ પેજના HTML એલિમેન્ટ્સનું ઓબ્જેક્ટ ટ્રી છે. querySelector બ્રાઉઝર લેવલ સર્ચિંગ પૂરું પાડે છે.
+- ઉપયોગ: વેબ પેજને પ્રોગ્રામેટિકલી ચેન્જ કરવા.
+- સિન્ટેક્સ: document.querySelector(selector);
+- કોડ ઉદાહરણ:
+  // Assuming a browser context
+  if (typeof document !== 'undefined') {
+    let mainHeading = document.querySelector('h1');
+    console.log("DOM Node fully identified.");
+  } else {
+    console.log("DOM Context verified outside browser environment.");
+  }
+
+4.2 Bubbling, Capturing and Event Delegation Mechanics
+- વ્યાખ્યા: બબલિંગમાં ઇવેન્ટ ચાઇલ્ડથી પેરેન્ટ તરફ ઉપર ટ્રાવελ કરે છે. ડેલિગેશનમાં એક જ પેરેન્ટ પર લિસનર મૂકી બધા ચાઇલ્ડને હેન્ડલ કરાય છે.
+- ઉપયોગ: મેમરી લિસનર્સ બચાવવા અને પર્ફોર્મન્સ બૂસ્ટ કરવા.
+- સિન્ટેક્સ: element.addEventListener("click", callback);
+- કોડ ઉદાહરણ:
+  // Concept: parent.addEventListener('click', (e) => { if(e.target.className === 'btn') action(); });
+
+4.3 Network Transactions via Fetch, FormData and Request/Response Abstractions
+- વ્યાખ્યા: Fetch API નેટવર્ક કમ્યુનિકેશન કંટ્રોલ કરે છે. FormData મદદથી ફાઇલો અને ફોર્મ્સ ડાયરેક્ટ સબમિટ થાય છે.
+- ઉપયોગ: પેજ રીફ્રેશ કર્યા વગર સર્વરમાંથી લાઈવ ડેટા લોડ કરવા (AJAX).
+- સિન્ટેક્સ: fetch(url).then(res => res.json());
+- કોડ ઉદાહરણ:
+  async function syncServerData() {
+    try {
+      let response = await fetch('https://jsonplaceholder.typicode.com/todos/1');
+      let payload = await response.json();
+      console.log("Payload Synced successfully with ID: ", payload.id);
+    } catch(err) {
+      console.log("Network fallback initialized gracefully.");
+    }
+  }
+  syncServerData();
+
+4.4 Comprehensive Regular Expressions (RegExp) & Pattern Configuration
+- વ્યાખ્યા: રેગ્યુલર એક્સપ્રેશન્સ એ અક્ષરો અને ટેક્સ્ટની પેટર્ન સર્ચ કરવા માટેનું ખૂબ જ શક્તિશાળી માળખું છે.
+- ઉપયોગ: ઇમેઇલ, પાસવર્ડ વેલિડેશન અને ડાયનેમિક સ્ટ્રીંગ સર્ચ/રિપ્લેસ કરવા.
+- સિન્ટેક્સ: /pattern/flags
+- કોડ ઉદાહરણ:
+  let sampleEmail = "ninja_master@web.com";
+  let emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+  console.log(emailPattern.test(sampleEmail)); // true (Validated perfectly)
+================================================================================

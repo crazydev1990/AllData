@@ -1,0 +1,112 @@
+# સંપૂર્ણ Tally Prime માર્ગદર્શિકા (A to Z Step-by-Step Guide)
+
+આ બુકમાં Tally Prime સોફ્ટવેરને શરૂઆતથી લઈને એન્ડ સુધી સંપૂર્ણ સરળ ગુજરાતી ભાષામાં સમજાવવામાં આવ્યું છે. દરેક સ્ક્રીન, ટોપિક, કોન્સેપ્ટ અને સ્ટેપ-બાય-સ્ટેપ એકાઉન્ટિંગ પ્રક્રિયા નીચે મુજબ છે.
+
+---
+
+## પ્રકરણ ૧: એકાઉન્ટિંગના મૂળભૂત નિયમો (Basics of Accounting)
+Tally શીખતા પહેલાં કોમર્સના પાયાના નિયમો સમજવા જરૂરી છે. વ્યાપારના દરેક વ્યવહારની બે બાજુ હોય છે: ઉધાર (Debit - Dr.) અને જમા (Credit - Cr.).
+
+### ખાતાના પ્રકારો અને તેના સુવર્ણ નિયમો (Golden Rules of Accounting):
+1. **વ્યક્તિગત ખાતા (Personal Account):** જીવંત વ્યક્તિ અથવા કાયદેસરની કૃત્રિમ સંસ્થા (જેમ કે બેંક, દુકાન, કંપની) ના ખાતા. 
+   * *નિયમ:* લેનાર ખાતે ઉધાર કરો, આપનાર ખાતે જમા કરો.
+2. **માલ-મિલકત ખાતા (Real Account):** ધંધાની તમામ અસ્કયામતો (જેમ કે કેશ, ફર્નિચર, બિલ્ડિંગ, કમ્પ્યુટર) ના ખાતા.
+   * *નિયમ:* માલ-મિલકત આવે તો ઉધાર કરો, માલ-મિલકત જાય તો જમા કરો.
+3. **Sub-ઉપજ-ખર્ચ ખાતા (Nominal Account):** ધંધાના તમામ ખર્ચ, નુકસાન, આવક કે ઉપજના ખાતા (જેમ કે પગાર, ભાડું, વ્યાજ).
+   * *નિયમ:* ખર્ચ કે નુકસાન ખાતે ઉધાર કરો, આવક કે ઉપજ ખાતે જમા કરો.
+
+---
+
+## પ્રકરણ ૨: Tally Prime ઇન્સ્ટોલેશન અને કંપની સેટઅપ
+### ૧. નવી કંપની બનાવવી (Company Creation Screen):
+* સ્ટેપ 1: Tally ઓપન કરીને 'Create Company' પર એન્ટર કરો.
+* સ્ટેપ 2: Company Name: તમારી કંપની કે દુકાનનું પૂરું નામ લખો.
+* સ્ટેપ 3: State: લિસ્ટમાંથી 'Gujarat' પસંદ કરો (GST ગણતરી માટે આ ખૂબ જરૂરી છે).
+* સ્ટેપ 4: Financial Year Beginning From: સામાન્ય રીતે ૧ એપ્રિલ (દા.ત. 1-Apr-2026) રાખવી.
+* સ્ટેપ 5: Ctrl + A દબાવીને કંપની સેવ કરો.
+
+### ૨. કંપની ફીચર્સ સેટિંગ્સ (F11 Features Screen):
+કંપની બનતાની સાથે જ 'Company Features' ની સ્ક્રીન ખુલશે. અહીં જરૂરિયાત મુજબના ઓપ્શન્સ સેટ કરો:
+* **Maintain Accounts:** આ ઓપ્શનને 'Yes' રાખવો જેથી હિસાબો રાખી શકાય.
+* **Maintain Inventory:** જો માલસામાન (સ્ટોક) નો હિસાબ પણ રાખવો હોય તો 'Yes' કરો.
+* **Enable Goods and Services Tax (GST):** GST ના હિસાબો માટે 'Yes' કરી તમારી કંપનીનો GSTIN નંબર અને અન્ય વિગતો ભરો.
+* **Maintain Payroll:** કર્મચારીઓના પગાર પત્રક મેનેજ કરવા માટે આને 'Yes' કરો.
+
+---
+
+## પ્રકરણ ૩: ગ્રુપ્સ અને લેજર્સ સેટઅપ (Groups & Ledgers)
+Tally માં મુખ્ય ૨૮ પ્રી-ડિફાઇન્ડ ગ્રુપ્સ હોય છે. કોઈપણ ખાતું (Ledger) બનાવતી વખતે તેને સાચા ગ્રુપ (Under Group) માં મૂકવું અનિવાર્ય છે.
+
+### મુખ્ય લેજર્સ અને તેના અંડર ગ્રુપ્સનું કોષ્ટક:
+* Capital Account -> Under: Capital Account (માલિકની મૂડીનું ખાતું)
+* SBI / HDFC Bank -> Under: Bank Accounts (બેંક ચાલુ કે બચત ખાતું)
+* Cash Account -> Under: Cash-in-Hand (રોકડ સિલક)
+* Purchase Account -> Under: Purchase Accounts (માલની ખરીદી માટે)
+* Sales Account -> Under: Sales Accounts (માલના વેચાણ માટે)
+* Ramesh (જેની પાસેથી માલ ખરીદ્યો) -> Under: Sundry Creditors (લેણદાર)
+* Suresh (જેને માલ વેચ્યો) -> Under: Sundry Debtors (દેવાદાર)
+* Office Rent / Salary -> Under: Indirect Expenses (ધંધાના પરોક્ષ ખર્ચાઓ)
+* Interest Received -> Under: Indirect Incomes (ધંધાની પરોક્ષ આવકો)
+* Computer / Furniture -> Under: Fixed Assets (કાયમી મિલકતો)
+
+### લેજર બનાવવાની રીત:
+1. Gateway of Tally -> Create -> Ledger પર જાઓ.
+2. Name માં ખાતાનું નામ લખો અને Under માં યોગ્ય ગ્રુપ સિલેક્ટ કરો.
+3. Ctrl + A કરીને સેવ કરો.
+
+---
+
+## પ્રકરણ ૪: ઇન્વેન્ટરી મેનેજમેન્ટ (Inventory / Stock Management)
+જો તમે વસ્તુઓનું ખરીદ-વેચાણ કરો છો, તો ઇન્વેન્ટરી સેટઅપ કરવું પડશે. આના માટે Gateway of Tally -> Create પર જઈ આ ત્રણ વસ્તુ બનાવો:
+1. **Units of Measure:** વસ્તુ શેમાં વેચાય છે તે નક્કી કરો. જેમ કે Nos (નંગ), Kgs (કિલોગ્રામ).
+2. **Stock Groups:** વસ્તુઓનું કેટેગરી નક્કી કરો. જેમ કે 'Electronics', 'Groceries'.
+3. **Stock Items:** મુખ્ય પ્રોડક્ટનું નામ. જેમ કે 'Dell Laptop'. આમાં Units માં 'Nos' સેટ કરો.
+
+---
+
+## પ્રકરણ ૫: વાઉચર એન્ટ્રી અને શોર્ટકટ કીઝ (Voucher Entries)
+ધંધાના રોજિંદા વ્યવહારો નોંધવા માટે Gateway of Tally -> Vouchers પર જવાનું રહેશે. મુખ્ય વાઉચર્સ નીચે મુજબ છે:
+* **F4: Contra Voucher:** માત્ર કેશ અને બેંક વચ્ચેના વ્યવહારો માટે. જેમ કે બેંકમાં કેશ જમા કરાવી.
+* **F5: Payment Voucher:** ધંધામાંથી કોઈપણ નાણાં ચૂકવાય ત્યારે. જેમ કે પગાર રોકડો ચૂકવ્યો, લાઈટ બિલ આપ્યું.
+* **F6: Receipt Voucher:** ધંધામાં કોઈપણ નાણાં આવે ત્યારે. જેમ કે ગ્રાહક પાસેથી ચેક મળ્યો.
+* **F7: Journal Voucher:** બિન-રોકડ (Non-cash) અને એડજસ્ટમેન્ટ એન્ટ્રી માટે. જેમ કે મિલકત પર ઘસારો (Depreciation) ગણવો.
+* **F8: Sales Voucher:** ગ્રાહકને માલનું વેચાણ કરવા માટે. આમાં રોકડેથી કે ઉધાર વેચાણનું બિલ બને છે.
+* **F9: Purchase Voucher:** વેપારી પાસેથી માલની ખરીદી કરવા માટે.
+
+---
+
+## પ્રકરણ ૬: GST ટેક્સેશન સિસ્ટમ (GST Entry Setup)
+Tally Prime માં ટેક્સ ઓટોમેટીક ગણવા માટે નીચે મુજબના ૩ ટેક્સ લેજર્સ બનાવવા પડે છે:
+1. **CGST:** Central GST - Under: Duties & Taxes ગ્રુપ, Tax Type 'Central Tax'.
+2. **SGST:** State GST - Under: Duties & Taxes ગ્રુપ, Tax Type 'State Tax'.
+3. **IGST:** Integrated GST - Under: Duties & Taxes ગ્રુપ, Tax Type 'Integrated Tax'.
+
+### GST બિલ બનાવવાની રીત:
+જ્યારે તમે Sales (F8) અથવા Purchase (F9) વાઉચરમાં એન્ટ્રી કરો, ત્યારે સ્ટોક આઈટમ સિલેક્ટ કર્યા પછી છેલ્લે CGST અને SGST લેજર્સ ઉમેરશો એટલે Tally આઈટમ પર સેટ કરેલા ટકા મુજબ ટેક્સ આપમેળે ગણી લેશે.
+
+---
+
+## પ્રકરણ ૭: સંપૂર્ણ પેરોલ મેનેજメント (Complete Payroll Process)
+કર્મચારીઓનો પગાર ઓટોમેટીક ગણવા માટે પેરોલ મોડ્યુલ આ રીતે સ્ટેપ-બાય-સ્ટેપ સેટ થાય છે:
+* સ્ટેપ 1: **Employee Group:** ડિપાર્ટમેન્ટ બનાવો (દા.ત. Sales, Production) -> Gateway of Tally -> Create -> Employee Group.
+* સ્ટેપ 2: **Employees Profile:** કર્મચારીનું નામ, જોઈનિંગ ડેટ અને બેંક ડિટેલ્સ ભરો -> Create -> Employee.
+* સ્ટેપ 3: **Attendance Types:** હાજરીના પ્રકારો બનાવો (Present -> Attendance with pay, Absent -> Leave without pay).
+* સ્ટેપ 4: **Pay Heads:** પગારના ભાગો બનાવો: Basic Salary (On Attendance), HRA (Computed), PF Deduction (Statutory % કપાત), Professional Tax.
+* સ્ટેપ 5: **Salary Details:** Alter -> Salary Details માં જઈને કર્મચારી વાઈઝ બેઝિક પગાર સેટ કરો.
+* સ્ટેપ 6: **Attendance Voucher:** મહિનાના અંતે વઉચર્સમાં જઈ Ctrl + F5 દબાવીને કર્મચારીઓની હાજરીના દિવસો ભરો.
+* સ્ટેપ 7: **Payroll Autofill:** Vouchers માં Ctrl + F4 (Payroll) દબાવીને Ctrl + F (Autofill) કરો. 'Salary' પ્રોસેસ સિલેક્ટ કરતા જ આખા મહિનાનો પગાર આપમેળે ગણાઈ જશે.
+
+---
+
+## પ્રકરણ ૮: ફાઇનાન્સિયલ રિપોર્ટ્સ અને ડેટા બેકઅપ
+તમામ એન્ટ્રીઓ થઈ ગયા પછી Tally રિપોર્ટ્સ આપમેળે તૈયાર કરે છે જે Gateway of Tally ની મુખ્ય સ્ક્રીન પરથી જોઈ શકાય છે:
+* **Balance Sheet (પાકું સરવૈયું):** ધંધાની મિલકતો (Assets) અને દેવા (Liabilities) ની સ્થિતિ જાણવા માટે.
+* **Profit & Loss A/c:** ધંધામાં ચોખ્ખો નફો કે નુકસાન જાણવા માટે.
+* **Stock Summary:** કઈ વસ્તુનો કેટલો સ્ટોક ગોડાઉનમાં પડ્યો છે તેની લાઈવ વિગત જોવા.
+* **Day Book:** આખા દિવસ દરમિયાન થયેલા તમામ વ્યવહારો એકસાથે લિસ્ટ સ્વરૂપે જોવા.
+
+### ડેટા સુરક્ષા અને બેકઅપ (Data Backup & Restore):
+* સ્ટેપ 1: Tally માં ઉપર આપેલા 'Data' ઓપ્શન પર ક્લિક કરો (અથવા Alt + Y દબાવો).
+* સ્ટેપ 2: Backup પર એન્ટર કરો.
+* સ્ટેપ 3: Backup Destination Path માં જ્યાં ડેટા સેવ કરવો હોય તે ફોલ્ડર (જેમ કે D:/TallyBackup) પસંદ કરો.
+* સ્ટેપ 4: કંપની સિલેક્ટ કરીને 'End of List' કરો અને સેવ કરો.

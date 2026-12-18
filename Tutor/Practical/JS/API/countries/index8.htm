@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Concepts Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f9; }
+        .box { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        
+        /* Bubbling & Capturing Blocks */
+        #grandparent { background-color: #ffcccc; padding: 30px; border: 2px solid red; }
+        #parent { background-color: #ffebcc; padding: 20px; border: 2px solid orange; }
+        #child { background-color: #e6ffcc; padding: 10px; border: 2px solid green; font-weight: bold; cursor: pointer; }
+        
+        /* Delegation List */
+        #shopping-list { background-color: #e6f7ff; padding: 15px; border: 2px solid #1890ff; list-style: none; }
+        #shopping-list li { background: white; padding: 8px; margin-bottom: 5px; border: 1px solid #91d5ff; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <!-- 1. EVENT, EVENT OBJECT & EVENT LISTENER -->
+    <div class="box">
+        <h3>1. Event, Event Object & Event Listener</h3>
+        <button id="btn-click">Click & Check Console</button>
+    </div>
+
+    <!-- 2. EVENT BUBBLING & CAPTURING (PROPAGATION) -->
+    <div class="box">
+        <h3>2. Event Propagation (Bubbling & Capturing)</h3>
+        <div id="grandparent">Grandparent
+            <div id="parent">Parent
+                <div id="child">Click Child Tag</div>
+            </div>
+        </div>
+        <p><em>Note: Open Console (F12) to see the execution order!</em></p>
+    </div>
+
+    <!-- 3. EVENT DELEGATION -->
+    <div class="box">
+        <h3>3. Event Delegation</h3>
+        <ul id="shopping-list">
+            <li>Item 1 (Milk)</li>
+            <li>Item 2 (Bread)</li>
+            <li>Item 3 (Butter)</li>
+        </ul>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. EVENT, EVENT LISTENER & EVENT OBJECT
+        // ==========================================
+        const btn = document.getElementById("btn-click");
+
+        // "click" -> Event
+        // btn.addEventListener(...) -> Event Listener
+        // (e) -> Event Object (contains details about the event)
+        btn.addEventListener("click", (e) => {
+            console.log("--- Event Object Details ---");
+            console.log("Event Type:", e.type); // "click"
+            console.log("Clicked Element:", e.target); // <button> element
+        });
+
+
+        // ==========================================
+        // 2. EVENT PROPAGATION (BUBBLING & CAPTURING)
+        // ==========================================
+        const grandparent = document.getElementById("grandparent");
+        const parent = document.getElementById("parent");
+        const child = document.getElementById("child");
+
+        // Event Bubbling (Default: Inside to Outside)
+        child.addEventListener("click", () => {
+            console.log("Bubbling: Child Clicked");
+        });
+
+        parent.addEventListener("click", () => {
+            console.log("Bubbling: Parent Clicked");
+        });
+
+        // Event Capturing (Passed true as 3rd param: Outside to Inside)
+        grandparent.addEventListener("click", () => {
+            console.log("Capturing: Grandparent Clicked");
+        }, true);
+
+
+        // ==========================================
+        // 3. EVENT DELEGATION
+        // ==========================================
+        const shoppingList = document.getElementById("shopping-list");
+
+        // Instead of adding listeners to individual <li> tags,
+        // we add a single listener to the parent <ul> tag.
+        shoppingList.addEventListener("click", (e) => {
+            if (e.target.tagName === "LI") {
+                console.log("Delegation: You clicked on " + e.target.textContent);
+            }
+        });
+    </script>
+
+</body>
+</html>

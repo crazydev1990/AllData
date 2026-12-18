@@ -1,0 +1,70 @@
+$kind: http-example
+name: Add New Task
+request:
+  url: http://127.0.0.1:3000/api/task/create
+  method: POST
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: Learn VueJs
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: Learn VueJs
+        description: ""
+        disabled: false
+      - type: text
+        key: status
+        value: Completed
+        description: ""
+        disabled: false
+      - type: text
+        key: priority
+        value: Medium
+        description: ""
+        disabled: false
+      - type: text
+        key: dueDate
+        value: 2027-12-25
+        description: ""
+        disabled: false
+      - type: file
+        key: image
+        src:
+          - /C:/Users/Yash/Pictures/images.jpg
+        description: ""
+        disabled: false
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "323"
+    ETag: W/"143-7f5xEtANm7EpRvVKRaJHbNrhk68"
+    Date: Thu, 17 Dec 2026 10:31:12 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Task created successfully",
+        "data": {
+          "title": "Learn VueJs",
+          "description": "Learn VueJs",
+          "status": "Completed",
+          "priority": "Medium",
+          "dueDate": "2027-12-25T00:00:00.000Z",
+          "image": "1797503472538.jpg",
+          "_id": "6b23b9f053a792091462f948",
+          "createdAt": "2026-12-17T10:31:12.572Z",
+          "updatedAt": "2026-12-17T10:31:12.572Z",
+          "__v": 0
+        }
+      }
+order: 5000

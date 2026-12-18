@@ -1,0 +1,61 @@
+JavaScript Function Types in Detail
+
+1. Normal Function (Named Function)
+----------------------------------
+- Description: This is the traditional way of defining a function using the 'function' keyword followed by a specific name.
+- Key Feature: Hoisting applies to normal functions, meaning they can be called before they are defined in the code.
+- Example:
+  function greet(name) {
+      return "Hello " + name;
+  }
+  console.log(greet("Amit"));
+
+2. Function Expression
+----------------------
+- Description: A function expression defines a function inside an expression or assigns it to a variable.
+- Key Feature: They are not hoisted, so you cannot call them before their definition. They can be named or anonymous.
+- Example:
+  const add = function(a, b) {
+      return a + b;
+  };
+  console.log(add(5, 3));
+
+3. Arrow Function
+-----------------
+- Description: Introduced in ES6, arrow functions provide a shorter syntax to write functions using the '=>' operator.
+- Key Feature: They do not have their own 'this' context; instead, they inherit 'this' from the enclosing lexical scope. They are also not hoisted.
+- Example:
+  const multiply = (x, y) => x * y;
+  console.log(multiply(4, 5));
+
+4. Anonymous Function
+---------------------
+- Description: A function that does not have any name. 
+- Key Feature: It cannot be declared on its own; it is always used as part of an expression, assigned to a variable, or passed as an argument.
+- Example:
+  setTimeout(function() {
+      console.log("This runs after 1 second");
+  }, 1000);
+
+5. Higher-Order Function
+------------------------
+- Description: A function that takes one or more functions as arguments, or returns a function as its result, or both.
+- Key Feature: Enables functional programming patterns in JavaScript (e.g., map, filter, reduce).
+- Example:
+  function operation(num, action) {
+      return action(num);
+  }
+  const double = x => x * 2;
+  console.log(operation(5, double)); // Returns 10
+
+6. Callback Function
+--------------------
+- Description: A function that is passed into another function as an argument and is executed after some operation has been completed.
+- Key Feature: Crucial for handling asynchronous operations like API calls, timers, or event listeners.
+- Example:
+  Defination:
+  function processData(callback) {
+      console.log("Processing data...");
+      callback();
+  }
+  processData(() => console.log("Done!"));

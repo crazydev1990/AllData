@@ -1,0 +1,70 @@
+$kind: http-example
+name: Update Old Data Fetched In Edit
+request:
+  url: http://127.0.0.1:3000/api/task/update/6b23b8a153a792091462f944
+  method: PUT
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: Learn VanillaJs
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: Learn VanillaJs
+        description: ""
+        disabled: false
+      - type: text
+        key: status
+        value: Pending
+        description: ""
+        disabled: false
+      - type: text
+        key: priority
+        value: High
+        description: ""
+        disabled: false
+      - type: text
+        key: dueDate
+        value: 2027-12-25
+        description: ""
+        disabled: false
+      - type: file
+        key: image
+        src:
+          - /C:/Users/Yash/Pictures/images.jpg
+        description: ""
+        disabled: false
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "327"
+    ETag: W/"147-FxOq1WOEiN3ga9dd/9GIXjTsqyo"
+    Date: Thu, 17 Dec 2026 10:47:18 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Task updated successfully",
+        "data": {
+          "_id": "6b23b8a153a792091462f944",
+          "title": "Learn VanillaJs",
+          "description": "Learn VanillaJs",
+          "status": "Pending",
+          "priority": "High",
+          "dueDate": "2027-12-25T00:00:00.000Z",
+          "image": "1797504438678.jpg",
+          "createdAt": "2026-12-17T10:25:37.206Z",
+          "updatedAt": "2026-12-17T10:47:18.682Z",
+          "__v": 0
+        }
+      }
+order: 2000

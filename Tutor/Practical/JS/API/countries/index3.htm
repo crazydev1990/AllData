@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        p { color: red; } 
+    </style>
+</head>
+<body>
+
+    <p>I am Red (Main DOM)</p>
+    
+    <div id="secret-room"></div>
+
+    <script>
+        const host = document.getElementById("secret-room");
+        
+        const shadowRoot = host.attachShadow({ mode: "open" });
+
+        shadowRoot.innerHTML = `
+            <style> p { color: blue; } </style>
+            <p>I am Blue (Shadow DOM)</p>
+        `;
+    </script>
+</body>
+</html>

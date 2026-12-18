@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://127.0.0.1:3000/api/task/6b23b8a153a792091462f944
+method: GET
+examples: .resources/Fetch Single Task.resources/examples
+order: 3000

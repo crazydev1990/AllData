@@ -1,0 +1,126 @@
+યાદી અને વિગતવાર સમજૂતી (JavaScript Core & Advanced Concepts)
+
+=========================================
+૧. મુખ્ય મુદ્દાઓની સરળ ગુજરાતીમાં સમજૂતી
+=========================================
+
+૧. Callback Hell (કોલબેક હેલ):
+- જ્યારે આપણે એક પછી એક એમ ઘણા બધા અસિંક્રોનસ (async) કાર્યો કરવાના હોય, ત્યારે એક ફંક્શનની અંદર બીજું, તેની અંદર ત્રીજું એમ કોડ લખાતો જાય છે.
+- આના લીધે કોડનો આકાર પિરામિડ જેવો (Pyramid of Doom) થઈ જાય છે અને કોડ વાંચવો કે ડીબગ કરવો ખૂબ જ અઘરો બને છે. તેને 'Callback Hell' કહે છે.
+
+૨. Shadow DOM (શેડો ડીઓએમ):
+- આ વેબ કમ્પોનન્ટ્સનો એક ભાગ છે. તે મુખ્ય DOM થી અલગ એક ગુપ્ત અથવા આઇસોલેટેડ (isolated) DOM વૃક્ષ બનાવે છે.
+- આનાથી ફાયદો એ થાય છે કે શેડો ડીઓએમની અંદરના CSS સ્ટાઈલ અને આઈડી (ID) બહારના પેજને અસર કરતા નથી અને બહારની સ્ટાઈલ અંદર અસર કરતી નથી.
+
+૩. Event Loop (ઇવેન્ટ લૂપ):
+- JavaScript સિંગલ-થ્રેડેડ છે, એટલે કે તે એક સમયે એક જ કામ કરી શકે છે.
+- ઇવેન્ટ લૂપ એ એક મિકેનિઝમ છે જે કૉલ સ્ટેક (Call Stack) અને ટાસ્ક કયૂ (Task Queue / Microtask Queue) પર નજર રાખે છે. જ્યારે સ્ટેક ખાલી થાય, ત્યારે તે કયૂમાંથી અસિંક્રોનસ કોડને સ્ટેકમાં મોકલીને રન કરે છે.
+
+૪. Defer અને Async (ડીફર અને અસિંક):
+- જ્યારે આપણે <script> ટેગ વાપરીએ છીએ ત્યારે બ્રાઉઝર HTML લોડ કરવાનું અટકાવી સ્ક્રિપ્ટ ડાઉનલોડ કરવા લાગે છે.
+- async: સ્ક્રિપ્ટ બેકગ્રાઉન્ડમાં ડાઉનલોડ થાય છે અને જેવી ડાઉનલોડ થાય કે તરત જ રન થઈ જાય છે (આ સમયે HTML અટકી જાય છે).
+- defer: સ્ક્રિપ્ટ બેકગ્રાઉન્ડમાં ડાઉનલોડ થાય છે પણ તે આખું HTML પેજ લોડ (parse) થઈ ગયા પછી જ ક્રમબદ્ધ રન થાય છે.
+
+૫. Async / Await (અસિંક / અવેટ):
+- પ્રોમિસ (Promises) સાથે કામ કરવાની આ એક ખૂબ જ સરળ અને સુંદર રીત છે.
+- ફંક્શનની આગળ 'async' લખવાથી તે હંમેશા પ્રોમિસ રીટર્ન કરે છે.
+- ફંક્શનની અંદર 'await' લખવાથી જ્યાં સુધી પ્રોમિસ રિઝોલ્વ ન થાય ત્યાં સુધી કોડ ત્યાં જ થોભી જાય છે, જેનાથી અસિંક્રોનસ કોડ પણ સિંક્રોનસ (લાઈન બાય લાઈન) જેવો સરળ દેખાય છે.
+
+=========================================
+૨. JAVASCRIPT TUTORIAL INDEX & EXPLANATION IN GUJARATI
+=========================================
+
+[PART 1: THE JAVASCRIPT LANGUAGE]
+- JavaScript Fundamentals (જાવાસ્ક્રિપ્ટના પાયાના નિયમો)
+  * Hello, world!: પહેલો પ્રોગ્રામ રન કરવો.
+  * Code structure: સ્ટેટમેન્ટ્સ અને સેમિકોલનનો ઉપયોગ.
+  * The modern mode, "use strict": કોડને આધુનિક અને ભૂલ-રહિત મોડમાં ચલાવવો.
+  * Variables: ડેટા સ્ટોર કરવા માટે લેટ (let) અને કોન્સ્ટ (const).
+  * Data types: નંબર, સ્ટ્રિંગ, બુલિયન વગેરે ડેટાના પ્રકારો.
+  * Interaction: alert, prompt, confirm: યુઝર સાથે સંવાદ કરવા માટેના વિન્ડો પોપઅપ્સ.
+  * Type Conversions: એક ડેટા ટાઈપમાંથી બીજામાં રૂપાંતર.
+  * Basic operators, maths: સરવાળા, બાદબાકી, ગુણાકાર અને ભાગાકાર.
+  * Comparisons: ગ્રેટર ધેન, લેસ ધેન અને ઈકવલ ટુ ની સરખામણી.
+  * Conditional branching: if, '?': શરતોને આધારે કોડ ચલાવવો.
+  * Logical operators: AND (&&), OR (||), NOT (!) ઓપરેટર્સ.
+  * Nullish coalescing operator '??': જો વેલ્યુ null કે undefined હોય તો ડિફોલ્ટ વેલ્યુ સેટ કરવી.
+  * Loops: while and for: એક જ કોડ વારંવાર ચલાવવા માટે લૂપ્સ.
+  * The "switch" statement: મલ્ટીપલ ઓપ્શન્સમાંથી એક પસંદ કરવા માટે.
+  * Functions: ફરી ફરી વાપરી શકાય તેવો કોડ બ્લોક.
+  * Function expressions: વેરીએબલમાં ફંક્શન સ્ટોર કરવું.
+  * Arrow functions: ફંક્શન લખવાની ટૂંકી અને આધુનિક રીત.
+
+- Code quality (કોડની ગુણવત્તા)
+  * Debugging: બ્રાઉઝરમાં કોડની ભૂલો શોધવી.
+  * Coding Style & Comments: કોડ લખવાની સાચી રીત અને નોંધ લખવી.
+  * Automated testing with Mocha: ટેસ્ટિંગ ટૂલ્સનો ઉપયોગ.
+  * Polyfills and transpilers: જુના બ્રાઉઝરમાં નવો કોડ ચલાવવા માટેનું સેટઅપ.
+
+- Objects: the basics (ઓબ્જેક્ટ્સની સમજૂતી)
+  * Objects: કી-વેલ્યુ પેર સાથે ડેટા સ્ટોર કરવો.
+  * Object references and copying: મેમરી રેફરન્સ અને ક્લોનિંગ.
+  * Garbage collection: નકામી મેમરી આપોઆપ સાફ થવાની પ્રક્રિયા.
+  * Object methods, "this": ઓબ્જેક્ટની અંદરના ફંક્શન અને 'this' કીવર્ડ.
+  * Constructor, operator "new": નવા ઓબ્જેક્ટ બનાવવા માટે કન્સ્ટ્રક્ટર.
+  * Optional chaining '?.': એરર વગર સુરક્ષિત રીતે ઓબ્જેક્ટ પ્રોપર્ટી ચેક કરવી.
+  * Symbol type: યુનિક આઇડેન્ટિફાયર.
+
+- Data types in depth (ડેટા ટાઈપ્સની ઊંડી સમજ)
+  * Numbers & Strings: સંખ્યાઓ અને અક્ષરો સાથે કામ કરવું.
+  * Arrays & Array methods: લિસ્ટ બનાવવું અને તેને મેનિપ્યુલેટ કરવું (push, pop, map, filter).
+  * Iterables, Map and Set: એડવાન્સ કલેક્શન અને યુનિક વેલ્યુ સ્ટોરેજ.
+  * Destructuring assignment: એરે કે ઓબ્જેક્ટમાંથી સરળતાથી વેલ્યુ છૂટી પાડવી.
+  * Date and time & JSON methods: સમય-તારીખ અને ડેટા ટ્રાન્સફર ફોર્મેટ.
+
+- Advanced working with functions (ફંક્શન્સનું એડવાન્સ કામ)
+  * Recursion and stack: ફંક્શન પોતાની જાતને જ કોલ કરે તે પ્રક્રિયા.
+  * Variable scope, closure: ફંક્શનની અંદરના વેરીએબલની લાઈફ અને ક્લોઝરની શક્તિ.
+  * Scheduling: setTimeout and setInterval: અમુક સમય પછી કે દર થોડા સમયે કોડ રન કરવો.
+  * Function binding, call/apply/bind: 'this' કીવર્ડને ફિક્સ કરવો.
+
+- Prototypes, inheritance & Classes (પ્રોટોટાઈપ અને ક્લાસ ઓઓપી)
+  * Prototypal inheritance: એક ઓબ્જેક્ટ બીજા ઓબ્જેક્ટના ગુણો વારસામાં મેળવે.
+  * Class basic syntax: ઓબ્જેક્ટ ઓરિએન્ટેડ પ્રોગ્રામિંગ (OOP) માટે ક્લાસ બનાવવો.
+  * Class inheritance, Static, Private properties: વારસો અને સિક્યોરિટી ફીચર્સ.
+
+- Error handling (ભૂલોનું સંચાલન)
+  * try...catch: કોડ ક્રેશ થયા વગર ભૂલોને પકડવી અને હેન્ડલ કરવી.
+
+- Promises, async/await (પ્રોમિસ અને અસિંક્રોનસ)
+  * Introduction: callbacks: બેકગ્રાઉન્ડ ટાસ્ક માટે કોલબેક.
+  * Promise & Promises chaining: કોલબેક હેલથી બચવા પ્રોમિસ ચેઈનિંગ.
+  * Microtasks & Async/await: ઇવેન્ટ લૂપમાં માઇક્રોટાસ્ક અને અસિંક્રોનસ કોડને સરળ બનાવવો.
+
+- Modules & Miscellaneous (મોડ્યુલ્સ અને અન્ય)
+  * Export and Import: કોડને અલગ ફાઈલોમાં વિભાજીત કરવો.
+  * Proxy and Reflect: ઓબ્જેક્ટના બિહેવિયરને મોડિફાય કરવું.
+  * BigInt, Unicode, WeakRef: ખાસ ડેટા ટાઇપ્સ અને મેમરી હેન્ડલિંગ.
+
+[PART 2: BROWSER: DOCUMENT, EVENTS, INTERFACES]
+- Document (ડીઓએમ અને પેજ મેનીપ્યુલેશન)
+  * DOM tree: વેબપેજનો આખો સ્ટ્રક્ચર ટ્રી.
+  * Searching: getElement*, querySelector*: એલિમેન્ટ્સને શોધવા.
+  * Modifying the document: નવા એલિમેન્ટ્સ ઉમેરવા કે બદલવા.
+  * Styles and classes: CSS બદલવું.
+  * Coordinates & Scrolling: પેજ સ્ક્ર્રોલિંગ અને પોઝિશન માપવી.
+
+- Introduction to Events (ઇવેન્ટ્સની સમજ)
+  * Bubbling and capturing: ઇવેન્ટ અંદરથી બહાર કે બહારથી અંદર ફેલાવાની રીત.
+  * Event delegation: એક જ પેરન્ટ પર ઇવેન્ટ મૂકી બધા ચિલ્ડ્રન હેન્ડલ કરવા.
+  * UI Events: Mouse, Pointer, Keyboard events (માઉસ અને કીબોર્ડ ક્લિક્સ).
+  * Forms, controls: ફોર્મ સબમિટ, ચેન્જ અને ઇનપુટ ઇવેન્ટ્સ.
+
+- Document and resource loading (પેજ લોડિંગ સ્ક્રિપ્ટ્સ)
+  * Scripts: async, defer: સ્ક્રિપ્ટ લોડ થવાની વિગતવાર પ્રક્રિયા.
+  * Event loop: microtasks and macrotasks: બ્રાઉઝર બેકગ્રાઉન્ડ ટાસ્ક કેવી રીતે મેનેજ કરે છે.
+
+[PART 3: ADDITIONAL ARTICLES]
+- Network requests (નેટવર્ક વિનંતીઓ)
+  * Fetch, FormData, XMLHttpRequest: API માંથી ડેટા લાવવો અને મોકલવો.
+  * WebSocket, Long polling: રિયલ-ટાઇમ લાઈવ ડેટા કમ્યુનિકેશન.
+- Storing data in the browser (બ્રાઉઝર સ્ટોરેજ)
+  * Cookies, LocalStorage, sessionStorage, IndexedDB: બ્રાઉઝરમાં ડેટા કાયમી કે ટેમ્પરરી સાચવવો.
+- Web components (વેબ કમ્પોનન્ટ્સ)
+  * Custom elements & Shadow DOM: પોતાના કસ્ટમ ટેગ અને આઇસોલેટેડ DOM બનાવવું.
+- Regular expressions (રેગ્યુલર એક્સપ્રેશન્સ)
+  * Patterns, flags, quantifiers: ટેક્સ્ટ સર્ચ અને વેલિડેશન માટેના એડવાન્સ પેટર્ન.

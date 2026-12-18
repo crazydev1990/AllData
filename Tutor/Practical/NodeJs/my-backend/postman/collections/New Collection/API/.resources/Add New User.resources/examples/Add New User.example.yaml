@@ -1,0 +1,58 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:3000/createUser
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"id\":2,\r
+
+      \    \"name\":\"Yashpal Modi\",\r
+
+      \    \"email\":\"yashpalmodi@gmail.com\",\r
+
+      \    \"age\":36,\r
+
+      \    \"password\":\"156458\",\r
+
+      \    \"city\":\"Surat\",\r
+
+      \    \"skills\":[\"HTML\",\"CSS\"]\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "332"
+    ETag: W/"14c-q8vIoCxckcJXEpyGGcO0WmACJEQ"
+    Date: Wed, 16 Dec 2026 02:28:01 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "statusCode": 201,
+        "success": true,
+        "message": "new User object created successfully",
+        "data": {
+          "name": "Yashpal Modi",
+          "email": "yashpalmodi@gmail.com",
+          "password": "156458",
+          "age": 36,
+          "city": "Surat",
+          "skills": [
+            "HTML",
+            "CSS"
+          ],
+          "_id": "6b21f73180ea4c455af68657",
+          "createdAt": "2026-12-16T02:28:01.725Z",
+          "updatedAt": "2026-12-16T02:28:01.725Z",
+          "__v": 0
+        }
+      }
+order: 1000

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+
+    <div id="target-box">Original HTML Text</div>
+    <button id="change-btn">Change Now</button>
+
+    <script>
+        const targetBox = document.getElementById("target-box");
+        const changeBtn = document.getElementById("change-btn");
+
+        // 1. જાસૂસ (Observer) બનાવ્યો
+        const observer = new MutationObserver((mutations) => {
+            mutations.forEach((mutation) => {
+                console.log("HTML code changed live!", mutation.type);
+            });
+        });
+
+        // 2. નજર રાખવાનું શરૂ કર્યું (Observe config)
+        observer.observe(targetBox, { childList: true, characterData: true, subtree: true });
+
+        // બટન ક્લિક થતા જ HTML બદલાશે અને કન્સોલમાં મેસેજ આવશે
+        changeBtn.addEventListener("click", () => {
+            targetBox.textContent = "Text Updated via JavaScript!";
+        });
+    </script>
+</body>
+</html>

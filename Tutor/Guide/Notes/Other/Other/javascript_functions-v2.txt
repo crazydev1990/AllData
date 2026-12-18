@@ -1,0 +1,102 @@
+JavaScript Functions - સરળ ગુજરાતીમાં સમજૂતી
+
+1. Normal Function (સામાન્ય ફંક્શન / Named Function)
+- વ્યાખ્યા: આ એક સામાન્ય ફંક્શન છે જેને ચોક્કસ નામ આપવામાં આવે છે. તેને ફંક્શન ડિક્લેરેશન પણ કહેવાય છે.
+- ઉપયોગ: જ્યારે આપણે કોઈ કોડ વારંવાર વાપરવો હોય ત્યારે આનો ઉપયોગ થાય છે.
+- Syntax:
+function functionName(parameters) {
+    // code to be executed
+}
+- Example:
+function sayHello(name) {
+    return "નમસ્તે " + name;
+}
+console.log(sayHello("અમિત")); // Output: નમસ્તે અમિત
+
+--------------------------------------------------
+
+2. Function Expression (ફંક્શન એક્સપ્રેશન)
+- વ્યાખ્યા: જ્યારે કોઈ ફંક્શનને એક વેરિએબલ (Variable) ની અંદર સ્ટોર કરવામાં આવે, ત્યારે તેને ફંક્શન એક્સપ્રેશન કહેવાય છે.
+- ઉપયોગ: આ ફંક્શનને ત્યાં સુધી વાપરી શકાતું નથી જ્યાં સુધી તે કોડ લાઈન રન ન થાય (No hoisting).
+- Syntax:
+const variableName = function(parameters) {
+    // code to be executed
+};
+- Example:
+const add = function(a, b) {
+    return a + b;
+};
+console.log(add(5, 3)); // Output: 8
+
+--------------------------------------------------
+
+3. Arrow Function (એરો ફંક્શન)
+- વ્યાખ્યા: ES6 માં આવેલી આ એક ટૂંકી રીત છે, જેમાં 'function' કીવર્ડ લખવો પડતો નથી અને '=>' (Arrow) નો ઉપયોગ થાય છે.
+- ઉપયોગ: કોડ ટૂંકો અને સરળ લખવા માટે આનો બહુ ઉપયોગ થાય છે.
+- Syntax:
+const functionName = (parameters) => {
+    // code to be executed
+};
+- Example:
+const multiply = (x, y) => x * y;
+console.log(multiply(4, 5)); // Output: 20
+
+--------------------------------------------------
+
+4. Anonymous Function (અનામી ફંક્શન)
+- વ્યાખ્યા: જે ફંક્શનનું કોઈ નામ હોતું નથી તેને Anonymous ફંક્શન કહે છે.
+- ઉપયોગ: આ ફંક્શન સીધા જ કોઈ વેરિએબલમાં અથવા કોઈ બીજા ફંક્શનની અંદર (જેમ કે Callback માં) વપરાય છે.
+- Syntax:
+function(parameters) {
+    // code to be executed
+}
+- Example:
+setTimeout(function() {
+    console.log("આ ફંક્શન 2 સેકન્ડ પછી ચાલશે");
+}, 2000);
+
+--------------------------------------------------
+
+5. Higher-Order Function (હાયર-ઓર્ડર ફંક્શન)
+- વ્યાખ્યા: એવું ફંક્શન જે બીજા કોઈ ફંક્શનને આર્ગ્યુમેન્ટ (Argument) તરીકે લે છે અથવા કોઈ ફંક્શનને રીટર્ન (Return) કરે છે.
+- ઉપયોગ: ડેટા ફિલ્ટર કરવા, લૂપ ચલાવવા કે ગણતરીઓ સરળ કરવા માટે.
+- Syntax:
+function higherOrder(callbackFunction) {
+    // callbackFunction ને અહીં કૉલ કરી શકાય
+    callbackFunction();
+}
+- Example:
+function processArray(arr, action) {
+    for(let i = 0; i < arr.length; i++) {
+        action(arr[i]);
+    }
+}
+processArray([1, 2, 3], console.log); 
+// Output: 
+// 1
+// 2
+// 3
+
+--------------------------------------------------
+
+6. Callback Function (કૉલબેક ફંક્શન)
+- વ્યાખ્યા: જે ફંક્શનને બીજા કોઈ ફંક્શનની અંદર આર્ગ્યુમેન્ટ તરીકે પાસ કરવામાં આવે છે અને પછીથી રન કરવામાં આવે છે.
+- ઉપયોગ: અસિંક્રોનસ (Asynchronous) કામો કરવા માટે, જેમ કે ડેટા લોડ કરવો અથવા ટાઈમર સેટ કરવો.
+- Syntax:
+function mainFunction(callback) {
+    // કામ પૂરું થયા પછી
+    callback();
+}
+- Example:
+### 1. Simple Definition
+function greet(name, callback) {
+    console.log("હેલો " + name);
+    callback();
+}
+function sayBye() {
+    console.log("આવજો!");
+}
+greet("રાહુલ", sayBye);
+// Output:
+// હેલો રાહુલ
+// આવજો!

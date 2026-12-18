@@ -1,0 +1,119 @@
+:root {
+  --btn-abc: blue;
+  --bg-p: red
+}
+
+h4 {
+  font-size: 30px;
+  background-color: blueviolet;
+  color: white;
+  border-radius: 10px;
+}
+
+.cart span {
+  color: turquoise;
+  font-size: 30px;
+
+}
+
+input {
+  padding: 5px 10px !important;
+  border-radius: 10px;
+  border: 2px solid green;
+  background-color: lightgray;
+}
+
+select {
+  padding: 5px 30px !important;
+  border-radius: 10px !important;
+}
+.ads {
+  position: fixed;
+  right: 20px;
+  top: 330px;
+
+
+}
+* {
+  box-sizing: border-box;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+  padding: 20px;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 400px;
+  padding: 35px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.login-form h2 {
+  text-align: center;
+  color: #1e293b;
+  font-size: 30px;
+  margin: 0 0 10px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 13px;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #3730a3;
+}
+
+@media (max-width: 480px) {
+  .login-form {
+    padding: 25px 20px;
+  }
+}

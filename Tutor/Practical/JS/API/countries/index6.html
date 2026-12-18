@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f9; }
+        .box { background: white; padding: 15px; margin-bottom: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        button { padding: 8px 12px; margin-right: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1 id="main-title">Original Title</h1>
+        <p class="desc">This is a description text.</p>
+        <button id="btn-text">Change Text</button>
+    </div>
+
+    <div class="box">
+        <div id="html-container">Sada Text</div>
+        <button id="btn-html">Insert HTML Tag</button>
+    </div>
+
+    <div class="box">
+        <ul id="my-list">
+            <li>Item 1</li>
+        </ul>
+        <button id="btn-add">Add New Item</button>
+    </div>
+
+    <div class="box">
+        <p id="remove-target">This line will be deleted.</p>
+        <button id="btn-remove">Delete Above Line</button>
+    </div>
+
+    <div class="box">
+        <img id="my-img" src="https://placeholder.com" alt="Placeholder">
+        <br><br>
+        <button id="btn-style">Change Style & Attr</button>
+    </div>
+
+    <script>
+        // 1. SELECTING METHODS
+        const title = document.getElementById("main-title");
+        const description = document.querySelector(".desc");
+        const htmlContainer = document.querySelector("#html-container");
+        const myList = document.getElementById("my-list");
+        const removeTarget = document.getElementById("remove-target");
+        const myImg = document.getElementById("my-img");
+
+        // 2. CHANGING CONTENT (textContent)
+        document.getElementById("btn-text").addEventListener("click", () => {
+            title.textContent = "Title Changed!";
+            description.textContent = "New description text loaded.";
+        });
+
+        // 2. CHANGING CONTENT (innerHTML)
+        document.getElementById("btn-html").addEventListener("click", () => {
+            htmlContainer.innerHTML = "<strong>Bold Text Inside H3 Tag</strong>";
+        });
+
+        // 3. CREATING & APPENDING (createElement, appendChild)
+        document.getElementById("btn-add").addEventListener("click", () => {
+            const newItem = document.createElement("li");
+            newItem.textContent = "New Dynamic Item";
+            myList.appendChild(newItem);
+        });
+
+        // 4. REMOVING ELEMENTS (remove)
+        document.getElementById("btn-remove").addEventListener("click", () => {
+            if (removeTarget) {
+                removeTarget.remove();
+            }
+        });
+
+        // 5. STYLES & ATTRIBUTES (style, setAttribute)
+        document.getElementById("btn-style").addEventListener("click", () => {
+            title.style.color = "red";
+            title.style.backgroundColor = "yellow";
+            myImg.setAttribute("src", "https://placeholder.com");
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,2 @@
+.\CSS_css_complete_master_guide_gujarati.pdf -> .\CSS_css_complete_master_guide_gujarati.pdf: unable to find trailer dictionary while recovering damaged file
+.\CSS_tailwind_custom_guide_gujarati.pdf -> .\CSS_tailwind_custom_guide_gujarati.pdf: unable to find trailer dictionary while recovering damaged file

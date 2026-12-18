@@ -1,0 +1,269 @@
+================================================================================
+          TALLY PRIME COMPREHENSIVE PAYROLL & ACCOUNTING MASTER GUIDE
+                        (સંપૂર્ણ પેરોલ અને એકાઉન્ટિંગ માર્ગદર્શિકા)
+================================================================================
+
+આ માર્ગદર્શિકા Tally Prime સોફ્ટવેરમાં પેરોલ (Payroll) અને તેને લગતા એકાઉન્ટિંગના દરેક 
+કોન્સેપ્ટ, સ્ક્રીન સેટઅપ, વાઉચર એન્ટ્રી અને કાયદાકીય કપાત (Statutory Deductions) ને શરૂઆતથી 
+અંત સુધી કોઈ પણ વિગત છોડ્યા વિના વિગતવાર સમજાવે છે.
+
+--------------------------------------------------------------------------------
+પ્રકરણ ૧: પેરોલ અને એકાઉન્ટિંગના પાયાના સિદ્ધાંતો (Core Concepts)
+--------------------------------------------------------------------------------
+કોઈપણ કંપનીમાં પેરોલ મેનેજમેન્ટ એટલે માત્ર પગાર ચૂકવવો એટલું જ નથી, પરંતુ કર્મચારીના 
+મૂળ પગારથી લઈને તેના તમામ ભથ્થાં (Earnings), કપાતો (Deductions), હાજરી (Attendance) અને 
+સરકારી નિયમોનું સચોટ સંચાલન કરવું તે છે.
+
+૧.૧ પગારના મુખ્ય ભાગો (Payroll Components):
+   * ગ્રોસ સેલરી (Gross Salary): કોઈપણ કપાત કર્યા પહેલાનો કુલ પગાર (Basic + All Allowances).
+   * નેટ સેલરી (Net Salary / Take-Home Salary): ગ્રોસ પગારમાંથી તમામ ટેક્સ અને ફંડની કપાત 
+     બાદ કર્યા પછી કર્મચારીના હાથમાં આવતી ચોખ્ખી રકમ.
+   * અર્નિંગ્સ (Earnings): કર્મચારીને કંપની તરફથી મળતી આવક (Basic, DA, HRA, TA).
+   * ડિડક્શન્સ (Deductions): સરકારી નિયમો અથવા કંપનીના નિયમો મુજબ પગારમાંથી થતી કપાત (PF, ESI, PT, TDS).
+
+૧.૨ એકાઉન્ટિંગના સુવર્ણ નિયમો (Golden Rules of Accounting):
+   પેરોલ એન્ટ્રી કરતી વખતે ખાતાના પ્રકારો અને તેના ઉધાર-જમા (Debit/Credit) ના નિયમો સમજવા જરૂરી છે:
+   * વ્યક્તિગત ખાતા (Personal Account): લેનાર ખાતે ઉધાર (Debit the Receiver), આપનાર ખાતે જમા (Credit the Giver).
+     (દા.ત. કર્મચારીનું ખાતું અથવા લોન ખાતું)
+   * માલ-મિલકત ખાતા (Real Account): આવે તે ઉધાર (Debit what comes in), જાય તે જમા (Credit what goes out).
+     (દા.ત. કેશ અથવા બેંક ખાતું)
+   * ઉપજ-ખર્ચ ખાતા (Nominal Account): ખર્ચ કે નુકસાન ઉધાર કરો (Debit Expenses & Losses), આવક કે નફો જમા કરો (Credit Incomes & Gains).
+     (દા.ત. સેલરી એકાઉન્ટ - કંપની માટે ખર્ચ હોવાથી હંમેશા ઉધાર થશે)
+
+--------------------------------------------------------------------------------
+પ્રકરણ ૨: Tally Prime માં પૂર્વ-તૈયારી અને સેટઅપ (Initial Setup & F11 Features)
+--------------------------------------------------------------------------------
+Tally Prime માં પેરોલ ફીચર બાય-ડિફોલ્ટ બંધ હોય છે. તેને ચાલુ કરવા માટે નીચે મુજબના સ્ટેપ્સ અનુસરો:
+
+સ્ટેપ ૨.૧: કંપની ઓપન અથવા ક્રિએટ કરો
+   * Tally Prime ચાલુ કરો. 'Gateway of Tally' સ્ક્રીન પર જાઓ.
+   * જો નવી કંપની બનાવવી હોય તો Alt + K (Company) ➡️ Create પર ક્લિક કરો.
+
+સ્ટેપ ૨.૨: પેરોલ ફીચર્સ એક્ટિવેટ કરવા (F11 Features)
+   * Gateway of Tally પર રહીને કીબોર્ડ પરથી F11 બટન દબાવો.
+   * આખી કંપની ફીચર્સની વિન્ડો ખુલશે. તેમાં નીચે મુજબના ઓપ્શન્સ સેટ કરો:
+     - Maintain Payroll ➡️ YES કરો.
+     - Enable Payroll Statutory ➡️ YES કરો (જો PF, ESI, Professional Tax અને Income Tax ની ગણતરી ઓટોમેટીક કરવી હોય તો).
+   * જ્યારે તમે 'Enable Payroll Statutory' ને YES કરશો, ત્યારે એક નવી પેટા-સ્ક્રીન (Sub-screen) ખુલશે. તેમાં કંપનીની સરકારી નોંધણીની વિગતો ભરવાની રહેશે:
+     - Company PF Code / Account Number
+     - Company ESI Code / Registration Number
+     - Professional Tax (PT) Registration Number & Circle
+     - Income Tax TAN Number & Income Tax Circle/Ward
+   * બધી વિગતો ભરીને Ctrl + A દબાવીને સ્ક્રીન સેવ કરો.
+
+--------------------------------------------------------------------------------
+પ્રકરણ ૩: પેરોલ માસ્ટર્સનું સ્ટેપ-બાય-સ્ટેપ ક્રિએશન (Payroll Masters - 7 Pillar Steps)
+--------------------------------------------------------------------------------
+Tally માં પેરોલ સિસ્ટમ સંપૂર્ણ રીતે ચલાવવા માટે ૭ મુખ્ય માસ્ટર્સ (સ્ટ્રક્ચર) ક્રમિક રીતે બનાવવા પડે છે. આ સ્ટેપ્સમાં કોઈ ફેરફાર કરવો નહીં.
+
+સ્ટેપ ૩.૧: એમ્પ્લોયી ગ્રુપ્સ (Employee Groups - ડિપાર્ટમેન્ટ)
+કંપનીમાં કામ કરતા અલગ-અલગ વિભાગો નક્કી કરવા માટે આ ઓપ્શન વપરાય છે.
+   * પાથ: Gateway of Tally ➡️ Create ➡️ Employee Group
+   * Screen Fields:
+     - Name: Accounts Department / Sales Department / Production Department
+     - Under: Primary
+     - Define Salary Details: આ સ્ક્રીન પર NO રાખવું.
+   * એન્ટર આપીને સેવ કરો.
+
+સ્ટેપ ૩.૨: એમ્પ્લોયી પ્રોફાઇલ (Employees - કર્મચારી વિગત)
+દરેક કર્મચારીની માસ્ટર એન્ટ્રી અને તેની અંગત તથા ઓફિશિયલ વિગતો અહીં ઉમેરો.
+   * પાથ: Gateway of Tally ➡️ Create ➡️ Employee
+   * Screen Fields:
+     - Name: Rameshbhai Patel
+     - Under: લિસ્ટમાંથી તેનો ડિપાર્ટમેન્ટ પસંદ કરો (દા.ત. Accounts Department)
+     - Date of Joining: કંપનીમાં જોડાયાની તારીખ (દા.ત. 01-Apr-2026)
+     - Define Salary Details: અત્યારે NO રાખવું (આપણે આ સ્ટેપ આગળ ડિટેલમાં કરીશું).
+     - General Information: કર્મચારીનો એમ્પ્લોયી નંબર, હોદ્દો (Designation), ફંક્શન, લોકેશન, જેન્ડર અને બર્થ ડેટ લખો.
+     - Payment Details: બેંક એકાઉન્ટની વિગતો (Account Number, IFS Code, Bank Name) ઉમેરો જેથી ડાયરેક્ટ સેલરી ટ્રાન્સફર થઈ શકે.
+     - Statutory Details: કર્મચારીનો PAN નંબર, આધાર નંબર, PF એકાઉન્ટ નંબર (UAN), ESI નંબર ઉમેરો.
+   * એન્ટર આપી સેવ કરો.
+
+સ્ટેપ ૩.૩: યુનિટ્સ (Units - કાર્ય ગણતરીના એકમો)
+સમય અને હાજરી કયા એકમમાં ગણાશે તે નક્કી કરો (જેમ કે દિવસો અથવા કલાકો).
+   * પાથ: Gateway of Tally ➡️ Create ➡️ Units (Work)
+   * પહેલા સિમ્પલ યુનિટ બનાવો:
+     - Type: Simple
+     - Symbol: Hrs
+     - Formal Name: Hours
+   * બીજું યુનિટ બનાવો:
+     - Symbol: Mins
+     - Formal Name: Minutes
+   * હવે કમ્પાઉન્ડ યુનિટ બનાવો (ઓવરટાઇમની ચોક્કસ ગણતરી માટે):
+     - Type: Compound (પસંદ કરવા માટે Backspace દબાવી લિસ્ટમાંથી લો)
+     - First Unit: Hrs
+     - Conversion: 60
+     - Second Unit: Mins
+     (આનાથી Tally સમજી જશે કે ૧ કલાક એટલે ૬૦ મિનિટ થાય).
+
+સ્ટેપ ૩.૪: અટેન્ડન્સ / પ્રોડક્શન ટાઇપ્સ (Attendance / Production Types)
+હાજરી અને ઓવરટાઇમના માપદંડ નક્કી કરવા.
+   * પાથ: Gateway of Tally ➡️ Create ➡️ Attendance / Production Type
+   * તમારે મુખ્યત્વે ૩ પ્રકારના માસ્ટર્સ બનાવવા પડશે:
+     ૧. Present (હાજરી):
+        - Name: Present
+        - Under: Primary
+        - Attendance Type: Attendance / Leave with Pay (હાજર દિવસોનો પગાર મળશે)
+     ૨. Absent (ગેરહાજરી):
+        - Name: Absent
+        - Under: Primary
+        - Attendance Type: Leave without Pay (આ દિવસોનો પગાર કપાશે)
+     ૩. Overtime (ઓવરટાઇમ):
+        - Name: Overtime
+        - Under: Primary
+        - Attendance Type: Production (કામના આધારે ગણતરી)
+        - Unit: Hrs of 60 Mins (આપણે બનાવેલું કમ્પાઉન્ડ યુનિટ સિલેક્ટ કરો)
+   * દરેક માસ્ટરને એન્ટર આપી સેવ કરો.
+
+સ્ટેપ ૩.૫: પે-હેડ્સ ક્રિએશન (Pay Heads - મોસ્ટ ઈમ્પોર્ટન્ટ પાર્ટ)
+પે-હેડ એટલે પગાર પત્રકમાં દેખાતી દરેક લાઇન આઇટમ. દરેક પે-હેડનું સેટઅપ ખૂબ જ ચોક્કસ હોવું જરૂરી છે.
+
+   (A) Basic Salary (મૂળ પગાર):
+       - Name: Basic Salary
+       - Pay Head Type: Earnings for Employees
+       - Income Type: Fixed
+       - Under: Indirect Expenses (કંપની માટે ખર્ચ છે)
+       - Affect Net Salary: YES
+       - Name to appear in Payslip: Basic Salary
+       - Calculation Type: On Attendance
+       - Attendance / Leave with Pay: Present (લિસ્ટમાંથી પસંદ કરો)
+       - Calculation Period: Months
+       - Per Day Calculation Basis: As per Calendar Period (મહિનાના ૨૮, ૩૦ કે ૩૧ દિવસ ઓટોમેટીક ગણશે)
+
+   (B) HRA (House Rent Allowance - મકાન ભાડું ભથ્થું):
+       - Name: House Rent Allowance
+       - Pay Head Type: Earnings for Employees
+       - Income Type: Fixed 
+       - Under: Indirect Expenses
+       - Calculation Type: As Computed Value (આપણે બેઝિકના ટકાવારી પર ગણીશું)
+       - Calculation Period: Months
+       - Computation Info: On Specified Formula ➡️ Add Pay Head ➡️ Basic Salary પસંદ કરો.
+       - Slab Rate: Percentage ➡️ ૪૦% (અથવા કંપનીના નિયમ મુજબ ૨૦% કે ૫૦%)
+
+   (C) Overtime Pay (ઓવરટાઇમ કમાણી):
+       - Name: Overtime Pay
+       - Pay Head Type: Earnings for Employees
+       - Income Type: Variable
+       - Under: Indirect Expenses
+       - Calculation Type: On Production
+       - Production Type: Overtime (લિસ્ટમાંથી પસંદ કરો)
+
+   (D) Employee's PF Deduction @ 12% (કર્મચારીની પીએફ કપાત):
+       - Name: Provident Fund @ 12%
+       - Pay Head Type: Employee's Statutory Deductions
+       - Under: Current Liabilities (કંપનીએ આ પૈસા કાપીને સરકારમાં જમા કરાવવાના છે)
+       - Calculation Type: As Computed Value
+       - Calculation Period: Months
+       - Computation Info: On Specified Formula ➡️ Basic Salary (જો DA હોય તો Basic + DA)
+       - Slab Rate: Percentage ➡️ 12%
+
+   (E) Professional Tax - PT (વ્યવસાય વેરો - ગુજરાત સરકારના સ્લેબ મુજબ):
+       - Name: Professional Tax
+       - Pay Head Type: Employee's Statutory Deductions
+       - Under: Current Liabilities
+       - Calculation Type: On Current Salary Total (કુલ ગ્રોસ પગાર પર ગણતરી)
+       - Computation Info: ગુજરાત સરકારના નિયમ મુજબ સ્લેબ સેટ કરો:
+         * 0 થી 6000 ગ્રોસ સેલરી ➡️ 0 Rs
+         * 6001 થી 9000 ગ્રોસ સેલરી ➡️ 80 Rs
+         * 9001 થી 12000 ગ્રોસ સેલરી ➡️ 150 Rs
+         * 12000 થી વધુ ગ્રોસ સેલરી ➡️ 200 Rs (માસિક ફિક્સ કપાત)
+
+સ્ટેપ ૩.૬: સેલરી ડિટેલ્સ ડિફાઇન કરવી (Define Salary Details)
+હવે કયા કર્મચારીને કઈ સ્કીમ કે કેટલો બેઝિક પગાર આપવો છે તેનું માળખું સેટ કરો.
+   * પાથ: Gateway of Tally ➡️ Alter ➡️ Salary Details
+   * કર્મચારીનું નામ પસંદ કરો (દા.ત. Rameshbhai Patel).
+   * Effective From: જે તારીખથી પગાર સ્ટ્રક્ચર લાગુ કરવું હોય તે (દા.ત. 01-Apr-2026).
+   * Pay Head List: અહીં ક્રમશઃ બધા પે-હેડ્સ સિલેક્ટ કરો:
+     ૧. Basic Salary ➡️ સામે તેની ફિક્સ રકમ લખો (દા.ત. 30,000)
+     ૨. House Rent Allowance (Tally આપમેળે Computed લખશે)
+     ૩. Overtime Pay ➡️ સામે ૧ કલાકનો રેટ લખો (દા.ત. 150 Rs પ્રતિ કલાક)
+     ૪. Provident Fund @ 12%
+     ૫. Professional Tax
+   * એન્ટર દબાવીને સેવ કરો.
+
+--------------------------------------------------------------------------------
+પ્રકરણ ૪: સામાન્ય એકાઉન્ટિંગ લેજર્સનું સેટઅપ (Accounting Ledgers Support)
+--------------------------------------------------------------------------------
+પેરોલ વાઉચર પાસ કરતા પહેલા, બેઝિક એકાઉન્ટિંગ લેજર્સ બનેલા હોવા જરૂરી છે:
+   * પાથ: Gateway of Tally ➡️ Create ➡️ Ledger
+   ૧. Salary Payable A/c ➡️ Under: Current Liabilities (પગાર આપવાનો બાકી છે તે દર્શાવવા)
+   ૨. State Bank of India (અથવા તમારી કંપનીનું બેંક ખાતું) ➡️ Under: Bank Accounts
+
+--------------------------------------------------------------------------------
+પ્રકરણ ૫: માસિક પેરોલ પ્રોસેસ અને વાઉચર એન્ટ્રી (Monthly Voucher Processing)
+--------------------------------------------------------------------------------
+મહિનો પૂરો થાય એટલે પગાર બનાવવાની પ્રક્રિયા ૨ મુખ્ય ભાગમાં વહેંચાયેલી છે:
+
+ભાગ ૫.૧: હાજરીની એન્ટ્રી (Attendance Voucher Entry)
+પહેલા દરેક કર્મચારીએ મહિનામાં કેટલા દિવસ કામ કર્યું અને કેટલો ઓવરટાઇમ કર્યો તેની નોંધણી કરો.
+   * પાથ: Gateway of Tally ➡️ Vouchers ➡️ કીબોર્ડ પરથી F10 (Other Vouchers) દબાવો ➡️ Attendance પસંદ કરો (અથવા શોર્ટકટ કી Ctrl + F5 દબાવો).
+   * સ્ક્રીન પર તારીખ બદલવા F2 દબાવો (દા.ત. મહિનાની છેલ્લી તારીખ 30-Apr-2026).
+   * એન્ટ્રી કરવાની રીત:
+     - Employee Name: Rameshbhai Patel
+     - Attendance Type: Present ➡️ Value: 26 (ધારો કે ૨૬ દિવસ હાજર હતો)
+     - ફરી એ જ કર્મચારીનું નામ લો: Rameshbhai Patel
+     - Attendance Type: Overtime ➡️ Value: 10 (ધારો કે ૧૦ કલાક ઓવરટાઇમ કર્યો)
+   * એન્ટર આપી વાઉચર સેવ કરો.
+
+ભાગ ૨: ઓટોમેટીક પગાર જનરેશન (Payroll Voucher Entry via Auto-Fill)
+Tally નું સૌથી પાવરફુલ ફીચર 'Auto-Fill' છે, જેનાથી સેંકડો કર્મચારીઓનો પગાર એક જ સેકન્ડમાં ગણાઈ જાય છે.
+   * પાથ: Gateway of Tally ➡️ Vouchers ➡️ કીબોર્ડ પરથી F10 દબાવી Payroll Voucher પસંદ કરો (અથવા શોર્ટકટ કી Ctrl + F4 દબાવો).
+   * હવે સ્ક્રીનની જમણી બાજુ રહેલા Autofill ઓપ્શન પર ક્લિક કરો (અથવા Ctrl + F દબાવો).
+   * એક નાની વિન્ડો ખુલશે (Payroll Auto Fill), તેમાં નીચે મુજબની વિગતો ભરો:
+     - Process for: Salary
+     - From (જ્યારથી): 01-Apr-2026
+     - To (જ્યાં સુધી): 30-Apr-2026
+     - Employee Group: All Items (અથવા કોઈ ચોક્કસ ડિપાર્ટメント)
+     - Employee/Group: All Items
+     - Sort by: Employee Name
+     - Payroll Ledger: Salary Payable A/c (આપણે બનાવેલું લેજર પસંદ કરો)
+   * જેવું તમે એન્ટર આપશો, Tally આપમેળે રમેશભાઈના ૨૬ દિવસના હાજરીના આધારે બેઝિક પગાર, તેના પર ૪૦% HRA, ૧૦ કલાકનો ઓવરટાઇમ ઉમેરશે અને તેમાંથી પીએફ તથા ₹૨૦૦ પ્રોફેશનલ ટેક્સ કાપીને ચોખ્ખો પગાર (Net Salary) સ્ક્રીન પર લાવી દેશે.
+   * આ વાઉચરને એક્સેપ્ટ (Accept) કરીને સેવ કરી લો.
+
+--------------------------------------------------------------------------------
+પ્રકરણ ૬: કર્મચારીઓને પગારની ચુકવણી (Salary Payment Voucher)
+--------------------------------------------------------------------------------
+હવે બેંકમાંથી કર્મચારીના ખાતામાં પૈસા ટ્રાન્સફર કરવાની એન્ટ્રી કરો:
+   * પાથ: Gateway of Tally ➡️ Vouchers ➡️ F5 (Payment) દબાવો.
+   * અહીં ફરીથી ઓટોફિલનો ઉપયોગ કરવા Ctrl + F દબાવો.
+   * Payroll Auto Fill મેનુમાં:
+     - Process for: Payroll Payment
+     - From & To: 01-Apr-2026 થી 30-Apr-2026
+     - Voucher Date: 01-May-2026 (પગાર ચૂકવ્યાની તારીખ)
+     - Employee Group: All Items
+     - Bank/Cash Ledger: State Bank of India (તમારી બેંક સિલેક્ટ કરો)
+     - Payroll Ledger: Salary Payable A/c
+   * એન્ટર આપતા જ બેંકમાંથી ચૂકવવાપાત્ર કુલ રકમ ઓટોમેટીક ડેબિટ થઈ જશે અને બેંક ખાતું ક્રેડિટ થઈ જશે. વાઉચર સેવ કરો.
+
+--------------------------------------------------------------------------------
+પ્રકરણ ૭: પેરોલ રિપોર્ટ્સ અને સેલરી સ્લિપ ડાઉનલોડ (Reports & Payslip Generation)
+--------------------------------------------------------------------------------
+પગારની આખી પ્રક્રિયા પત્યા પછી ગમે ત્યારે રીપોર્ટ જોવા અને પ્રિન્ટ કરવા માટે નીચેના સ્ટેપ્સ ફોલો કરો:
+
+૭.૧ સિંગલ સેલરી સ્લિપ (Single Payslip) જોવી અને PDF બનાવવી:
+   * પાથ: Gateway of Tally ➡️ Display More Reports ➡️ Payroll Reports ➡️ Statutory Reports / Pay Sheet ➡️ Payslip પસંદ કરો.
+   * કર્મચારીનું નામ (Rameshbhai Patel) સિલેક્ટ કરો.
+   * આખી વિગતવાર સેલરી સ્લિપ સ્ક્રીન પર દેખાશે જેમાં ડાબી બાજુ Earnings અને જમણી બાજુ Deductions તેમજ નીચે હાજરીના દિવસો દેખાશે.
+   * આ સ્લિપ ડાઉનલોડ કે પ્રિન્ટ કરવા માટે Ctrl + P દબાવો. જો PDF સેવ કરવી હોય તો Configure માં જઈને Printer માં 'Microsoft Print to PDF' અથવા Export ઓપ્શનનો ઉપયોગ કરો.
+
+૭.૨ પે શીટ (Pay Sheet) રિપોર્ટ:
+   * જો આખી કંપનીના બધા એમ્પ્લોયીનો પગાર એકસાથે કોષ્ટક (Table) ફોર્મેટમાં જોવો હોય તો Payroll Reports માં જઈને Pay Sheet ઓપ્શન પસંદ કરો. આ રિપોર્ટ ઓડિટ અને મેનેજમેન્ટ એનાલિસિસ માટે ખૂબ ઉપયોગી છે.
+
+--------------------------------------------------------------------------------
+પ્રકરણ ૮: મહત્વની શોર્ટકટ કીઝ અને ટ્રબલશૂટિંગ (Shortcuts & Troubleshooting)
+--------------------------------------------------------------------------------
+પેરોલનું કામ ઝડપથી કરવા માટે નીચેની શોર્ટકટ કી મોઢે રાખવી:
+   * Ctrl + F5 ➡️ Attendance Voucher (હાજરી પૂરવા)
+   * Ctrl + F4 ➡️ Payroll Voucher (પગાર જનરેટ કરવા)
+   * Ctrl + F   ➡️ Autofill (ઓટોમેટીક કેલ્ક્યુલેશન વિન્ડો ઓપન કરવા)
+   * Alt + C    ➡️ વાઉચર એન્ટ્રી ચાલુ હોય ત્યારે જ સીધું નવું લેજર કે પે-હેડ બનાવવા.
+
+સામાન્ય ભૂલો અને તેનો ઉકેલ (Troubleshooting):
+   * પ્રશ્ન: ઓટોફિલ કરવા છતાં પગાર સ્ક્રીન પર શૂન્ય (0) બતાવે છે?
+     - ઉકેલ: ચેક કરો કે તમે તે મહિનાનું 'Attendance Voucher' સેવ કર્યું છે કે નહીં. જો હાજરી ૦ દિવસ હશે તો પગાર પણ ૦ જ ગણાશે.
+   * પ્રશ્ન: PF કે PT ઓટોમેટીક કપાતો નથી?
+     - ઉકેલ: પે-હેડ બનાવતી વખતે 'Calculation Type' માં 'As Computed Value' રાખ્યું છે કે નહીં અને અંડર ફોર્મ્યુલામાં 'Basic Salary' લિંક કર્યું છે કે નહીં તે ચકાસો.
+
+================================================================================
+આ માર્ગદર્શિકાના તમામ સ્ટેપ્સ લાઈવ કોમ્પ્યુટર સ્ક્રીન પર ક્રમશઃ કરવાથી તમે Tally Prime માં 
+પેરોલ એક્સપર્ટ બની શકશો.
+================================================================================

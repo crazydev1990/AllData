@@ -1,0 +1,39 @@
+$kind: http-request
+url: http://127.0.0.1:3000/api/task/update/6b23b8a153a792091462f944
+method: PUT
+body:
+  type: formdata
+  content:
+    - type: text
+      key: title
+      value: Learn VanillaJs
+      description: ""
+      disabled: false
+    - type: text
+      key: description
+      value: Learn VanillaJs
+      description: ""
+      disabled: false
+    - type: text
+      key: status
+      value: Completed
+      description: ""
+      disabled: false
+    - type: text
+      key: priority
+      value: High
+      description: ""
+      disabled: false
+    - type: text
+      key: dueDate
+      value: 2027-12-25
+      description: ""
+      disabled: false
+    - type: file
+      key: image
+      src:
+        - /C:/Users/Yash/Pictures/images.jpg
+      description: ""
+      disabled: false
+examples: .resources/Update Old Data Fetched In Edit.resources/examples
+order: 5000

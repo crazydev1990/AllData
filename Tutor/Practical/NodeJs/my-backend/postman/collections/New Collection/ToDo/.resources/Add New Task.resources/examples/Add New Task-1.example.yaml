@@ -1,0 +1,70 @@
+$kind: http-example
+name: Add New Task
+request:
+  url: http://127.0.0.1:3000/api/task/create
+  method: POST
+  body:
+    type: formdata
+    content:
+      - type: text
+        key: title
+        value: Learn NodeJs
+        description: ""
+        disabled: false
+      - type: text
+        key: description
+        value: Learn NodeJs
+        description: ""
+        disabled: false
+      - type: text
+        key: status
+        value: Pending
+        description: ""
+        disabled: false
+      - type: text
+        key: priority
+        value: High
+        description: ""
+        disabled: false
+      - type: text
+        key: dueDate
+        value: 2027-12-25
+        description: ""
+        disabled: false
+      - type: file
+        key: image
+        src:
+          - /C:/Users/Yash/Pictures/h2.jpg
+        description: ""
+        disabled: false
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "321"
+    ETag: W/"141-MPk7ar2/1Jq5GSVGvldceetvJgM"
+    Date: Thu, 17 Dec 2026 10:27:52 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Task created successfully",
+        "data": {
+          "title": "Learn NodeJs",
+          "description": "Learn NodeJs",
+          "status": "Pending",
+          "priority": "High",
+          "dueDate": "2027-12-25T00:00:00.000Z",
+          "image": "1797503272117.jpg",
+          "_id": "6b23b92853a792091462f945",
+          "createdAt": "2026-12-17T10:27:52.124Z",
+          "updatedAt": "2026-12-17T10:27:52.124Z",
+          "__v": 0
+        }
+      }
+order: 2000

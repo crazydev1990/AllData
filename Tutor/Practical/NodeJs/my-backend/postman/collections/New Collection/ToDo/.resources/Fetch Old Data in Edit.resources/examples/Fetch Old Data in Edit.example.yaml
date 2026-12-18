@@ -1,0 +1,35 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:3000/api/task/edit/6b23b8a153a792091462f944
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Access-Control-Allow-Origin: "*"
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "326"
+    ETag: W/"146-oNlxbUfM/A04rwEHHKcmBfnKKMk"
+    Date: Thu, 17 Dec 2026 10:37:50 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "message": "Task data fetched successfully",
+        "data": {
+          "_id": "6b23b8a153a792091462f944",
+          "title": "Learn PureJs",
+          "description": "Learn PureJs",
+          "status": "Pending",
+          "priority": "High",
+          "dueDate": "2027-12-25T00:00:00.000Z",
+          "image": "1797503137201.jpg",
+          "createdAt": "2026-12-17T10:25:37.206Z",
+          "updatedAt": "2026-12-17T10:25:37.206Z",
+          "__v": 0
+        }
+      }
+order: 1000

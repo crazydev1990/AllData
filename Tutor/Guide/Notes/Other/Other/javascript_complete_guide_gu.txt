@@ -1,0 +1,79 @@
+=== JAVASCRIPT COMPLETE SYLLABUS GUIDE IN GUJARATI ===
+
+1. An Introduction to JavaScript
+- વ્યાખ્યા (Definition): JavaScript એ એક લાઈટવેઈટ, ઈન્ટરપ્રેટેડ અને ડાયનેમિક પ્રોગ્રામિંગ લેંગ્વેજ છે.
+- ઉપયોગ (Usage): વેબ પેજને ઈન્ટરેક્ટિવ અને જીવંત બનાવવા માટે વપરાય છે.
+- કોડ ઉદાહરણ (Code Example):
+  console.log('Hello from JavaScript!');
+
+2. Manuals and specifications
+- વ્યાખ્યા (Definition): JavaScript ના સત્તાવાર ધોરણો ECMAScript (ECMA-262) દ્વારા નક્કી થાય છે.
+- ઉપયોગ (Usage): નવીનતમ ફીચર્સના નિયમો જાણવા માટે વપરાય છે.
+- કોડ ઉદાહરણ (Code Example):
+  // tc39.es પર ઓફિશિયલ પ્રોપોઝલ્સ જોઈ શકાય છે.
+
+3. Code editors
+- વ્યાખ્યા (Definition): કોડ લખવા માટેનું સોફ્ટવેર (જેમ કે VS Code).
+- ઉપયોગ (Usage): પ્રોફેશનલ કોડિંગ માટે.
+- કોડ ઉદાહરણ (Code Example): // VS Code નો રેફરન્સ વાપરો.
+
+4. Developer console
+- વ્યાખ્યા (Definition): બ્રાઉઝરનું ઈન-બિલ્ટ ડેવલપર ટૂલ.
+- ઉપયોગ (Usage): કોડ ટેસ્ટ અને ડિબગ કરવા.
+- કોડ ઉદાહરણ (Code Example): console.log('Console check');
+
+5. The modern mode, 'use strict'
+- વ્યાખ્યા (Definition): સિક્યોરિટી અને ભૂલો પકડવા માટેનો કડક નિયમાવલી મોડ.
+- ઉપયોગ (Usage): કોડની શરૂઆતમાં 'use strict' લખીને સિક્યોરિટી વધારવા.
+- કોડ ઉદાહરણ (Code Example):
+  'use strict';
+  x = 10; // Error
+
+6. Variables
+- વ્યાખ્યા (Definition): ડેટા સ્ટોર કરવાના કન્ટેનર્સ.
+- ઉપયોગ (Usage): let અને const ની મદદથી ડેટા સાચવવા.
+- કોડ ઉદાહરણ (Code Example):
+  let message = 'Hello';
+  const pi = 3.14;
+
+7. Data types
+- વ્યાખ્યા (Definition): ડેટાનો પ્રકાર (Number, String, Boolean, Object).
+- ઉપયોગ (Usage): અલગ અલગ પ્રકારની વેલ્યુઝ પર ઓપરેશન કરવા.
+- કોડ ઉદાહરણ (Code Example):
+  let age = 25; // Number
+  let name = 'Dev'; // String
+
+8. Nullish coalescing operator '??'
+- વ્યાખ્યા (Definition): ફક્ત null અથવા undefined માટે જ ડિફોલ્ટ વેલ્યુ આપતો ઓપરેટર.
+- ઉપયોગ (Usage): 0 અથવા ખાલી સ્ટ્રિંગને વેલિડ વેલ્યુ રાખવા.
+- કોડ ઉદાહરણ (Code Example):
+  let value = null;
+  console.log(value ?? 'Default');
+
+9. Arrow functions, the basics
+- વ્યાખ્યા (Definition): ફંક્શન લખવાની ટૂંકી અને આધુનિક સિન્ટેક્સ.
+- ઉપયોગ (Usage): શોર્ટ કોડ અને કોલબેક્સ સરળ બનાવવા.
+- કોડ ઉદાહરણ (Code Example):
+  const double = (n) => n * 2;
+
+10. Optional chaining '?.'
+- વ્યાખ્યા (Definition): નેસ્ટેડ પ્રોપર્ટી એક્સેસ કરતી વખતે એરર રોકવા માટેનો ઓપરેટર.
+- ઉપયોગ (Usage): જો પ્રોપર્ટી ન હોય તો 'undefined' રિટર્ન કરે, ક્રેશ ન થાય.
+- કોડ ઉદાહરણ (Code Example):
+  let user = {};
+  console.log(user?.address?.city);
+
+11. Promises, async/await
+- વ્યાખ્યા (Definition): અસિંક્રોનસ ઓપરેશન હેન્ડલ કરવાની આધુનિક પદ્ધતિ.
+- ઉપયોગ (Usage): API રિક્વેસ્ટ કે નેટવર્ક કોલ સરળતાથી ચલાવવા.
+- કોડ ઉદાહરણ (Code Example):
+  async function getData() {
+    let response = await fetch('url');
+  }
+
+12. DOM Tree & Fetch
+- વ્યાખ્યા (Definition): HTML પેજનું ઓબ્જેક્ટ સ્ટ્રક્ચર (DOM) અને નેટવર્ક કોલ કરવાની પદ્ધતિ (Fetch).
+- ઉપયોગ (Usage): ડાયનેમિક પેજ અપડેટ્સ કરવા.
+- કોડ ઉદાહરણ (Code Example):
+  document.querySelector('h1').innerText = 'Updated Title';
+

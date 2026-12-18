@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Colour Catcher 🎨</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: sans-serif;
+            background-color: #f4f4f4;
+            color: #333333;
+            padding-top: 30px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        body.dark-mode {
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+
+        body.dark-mode .box-container {
+            background-color: #2a2a2a;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        body.dark-mode .color-box {
+            border: 3px solid #2a2a2a;
+        }
+
+        #theme-btn {
+            padding: 8px 16px;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            background-color: #ffffff;
+            color: #333333;
+            margin-bottom: 15px;
+        }
+
+        body.dark-mode #theme-btn {
+            background-color: #333333;
+            color: #ffffff;
+            border: 1px solid #555;
+        }
+
+        .score-board {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .celebration-img {
+            width: 50px;
+            height: 50px;
+        }
+
+        .box-container {
+            display: grid;
+            grid-template-columns: repeat(6, 60px);
+            justify-content: center;
+            gap: 12px;
+            margin: 30px auto;
+            max-width: 450px;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .color-box {
+            width: 60px;
+            height: 60px;
+            cursor: pointer;
+            border-radius: 50%;
+            border: 3px solid #ffffff;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+            transition: transform 0.1s, box-shadow 0.1s;
+        }
+
+        .color-box:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+            z-index: 2;
+        }
+
+        .color-box:active {
+            transform: scale(0.95);
+        }
+
+        #target-text {
+            font-size: 40px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Colour Catcher 🎨</h1>
+    <button id="theme-btn" onclick="toggleMode()">Toggle Mode </button>
+    <div class="score-board">
+        <img class="celebration-img" src="https://www.photofunky.net/output/image/3/e/1/4/3e1433/photofunky.gif" alt="Hurray">
+        <h2>Score: <span id="score">0</span> | Time: <span id="timer">30</span> Seconds</h2>
+        <img class="celebration-img" src="https://www.photofunky.net/output/image/3/e/1/4/3e1433/photofunky.gif" alt="Hurray">
+    </div>
+    <hr>
+    <p>Click on color box:</p>
+    <div id="target-text"></div>
+    <hr>
+    <div class="box-container" id="box-container"></div>
+    <script>
+        let score = 0;
+        let timeLeft = 30;
+        let targetColor = "";
+        let colors = ["red", "green", "blue", "yellow", "beige", "bisque", "blanchedalmond", "blueviolet", "brown", "burlywood", "cadetblue", "chartreuse", "chocolate", "coral", "cornflowerblue", "cornsilk", "crimson", "cyan", "darkblue", "darkcyan", "darkgoldenrod", "darkgray"];
+
+        let container = document.getElementById("box-container");
+        colors.forEach(color => {
+            let button = document.createElement("button");
+            button.className = "color-box";
+            button.style.backgroundColor = color;
+            button.onclick = function () {
+                checkAnswer(color);
+            };
+            container.appendChild(button);
+        });
+
+        function nextRound() {
+            targetColor = colors[Math.floor(Math.random() * colors.length)];
+            document.getElementById("target-text").innerText = targetColor;
+            document.getElementById("target-text").style.color = targetColor;
+        }
+
+        function checkAnswer(clickedColor) {
+            if (timeLeft <= 0) return;
+            if (clickedColor === targetColor) {
+                score = score + 1;
+                document.getElementById("score").innerText = score;
+                nextRound();
+            } else {
+                if (score > 0) score = score - 1;
+                document.getElementById("score").innerText = score;
+            }
+        }
+
+        let clock = setInterval(function () {
+            timeLeft = timeLeft - 1;
+            document.getElementById("timer").innerText = timeLeft;
+            if (timeLeft === 0) {
+                clearInterval(clock);
+                alert("Time is up! Your final score is: " + score);
+                document.body.innerHTML = "<h1>Game Over! </h1><img class='celebration-img' src='https://www.picgifs.com/disney-gifs/disney-gifs/donald-duck/disney-graphics-donald-duck-587289.gif' alt='Hurray'><h2>Your Final Score: " + score + "</h2><img class='celebration-img' src='https://www.picgifs.com/disney-gifs/disney-gifs/donald-duck/disney-graphics-donald-duck-587289.gif' alt='Hurray'>";
+            }
+        }, 1000);
+
+        nextRound();
+        function toggleMode() {
+            document.body.classList.toggle("dark-mode");
+            let btn = document.getElementById("theme-btn");
+            if (document.body.classList.contains("dark-mode")) {
+                btn.innerText = "Toggle Mode ☀️";
+            } else {
+                btn.innerText = "Toggle Mode 🌙";
+            }
+        }
+    </script>
+</body>
+</html>

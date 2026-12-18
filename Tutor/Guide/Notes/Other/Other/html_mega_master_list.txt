@@ -1,0 +1,161 @@
+================================================================================
+HTML A TO Z MEGA MASTER LIST (0 TO HERO LEVEL)
+================================================================================
+
+1. FOUNDATIONS & ARCHITECTURE (LEVEL: BEGINNER)
+--------------------------------------------------------------------------------
+- What is HTML? (HyperText Markup Language role in Web Development)
+- History of HTML (HTML1 to HTML5 evolution & W3C/WHATWG specs)
+- How the Browser Renders HTML (Parsing, Tokenization, DOM Tree Construction)
+- Basic Document Anatomy (<!DOCTYPE html>, <html>, <head>, <body>)
+- Character Encoding (UTF-8, Meta charset)
+- HTML Syntax Rules (Opening/closing tags, self-closing tags, nesting rules)
+- HTML Comments (<!-- comment --> syntax and best practices)
+- White Space Collapse Behavior
+
+2. THE HEAD ELEMENT & METADATA (LEVEL: BEGINNER TO INTERMEDIATE)
+--------------------------------------------------------------------------------
+- Document Title (<title>)
+- Base URL configuration (<base>)
+- Linking External Resources (<link> for CSS, Favicons, Canonical URLs)
+- Inline Styles (<style>)
+- Inline Scripts (<script> async, defer, type="module")
+- Meta Tags for SEO (description, keywords, robots)
+- Meta Tags for Viewport & Responsiveness (width=device-width, initial-scale=1.0)
+- Open Graph (OG) & Twitter Cards Metadata
+
+3. GLOBAL ATTRIBUTES & CORE PROPERTIES (LEVEL: INTERMEDIATE)
+--------------------------------------------------------------------------------
+- Core Identifying Attributes (id, class)
+- Stylistic & Tooltip Attributes (style, title)
+- Language & Text Direction (lang, dir)
+- Accessibility & Interaction (tabindex, accesskey, autofocus)
+- Hiding Elements (hidden attribute)
+- Content Editing & Draggability (contenteditable, draggable, spellcheck)
+- Custom Data Attributes (data-* attributes for JS state sharing)
+
+4. TEXT BLOCK ELEMENTS & TYPOGRAPHY (LEVEL: BEGINNER)
+--------------------------------------------------------------------------------
+- Headings Hierarchy (<h1> to <h6> and SEO impacts)
+- Paragraphs (<p>)
+- Horizontal Rules (<hr>) and Preformatted Text (<pre>)
+- Line Breaks (<br>) vs Word Breaks (<wbr>)
+- Block Quotes (<blockquote> with cite attribute)
+
+5. INLINE TEXT PHRASE & FORMATTING ELEMENTS (LEVEL: BEGINNER TO INTERMEDIATE)
+--------------------------------------------------------------------------------
+- Importance/Emphasis (<strong>, <em>)
+- Stylistic Shifts (<b>, <i>, <u>)
+- Corrections & Revisions (<del>, <ins>, <s>)
+- Code & Tech Notation (<code>, <kbd>, <samp>, <var>)
+- Subscript & Superscript (<sub>, <sup>)
+- Small Print & Citations (<small>, <cite>)
+- Highlighting & Definitions (<mark>, <dfn>)
+- Short Quotations & Abbreviations (<q>, <abbr>)
+- Bi-Directional Text Isolation (<bdo>, <bdi>)
+- Ruby Annotations (<ruby>, <rt>, <rp> for East Asian typography)
+
+6. STRUCTURAL & SEMANTIC LAYOUT ELEMENTS (LEVEL: INTERMEDIATE)
+--------------------------------------------------------------------------------
+- Non-Semantic Containers (<div>, <span>)
+- Page Landmarks (<header>, <nav>, <main>, <footer>)
+- Content Grouping (<section>, <article>, <aside>)
+- Figures and Captions (<figure>, <figcaption>)
+- Time and Address representation (<time>, <address>)
+- Headings Grouping (<hgroup>)
+- Search Container (<search>)
+
+7. LISTS & DATA GROUPING (LEVEL: BEGINNER)
+--------------------------------------------------------------------------------
+- Unordered Lists (<ul>, <li>)
+- Ordered Lists (<ol> with type, start, reversed attributes)
+- Description Lists (<dl>, <dt>, <dd>)
+
+8. LINKS, ANCHORS & NAVIGATION (LEVEL: BEGINNER TO INTERMEDIATE)
+--------------------------------------------------------------------------------
+- Hypertext Anchors (<a> element)
+- Absolute vs Relative Paths
+- Destination Targets (_blank, _self, _parent, _top)
+- Telephone (tel:) and Email (mailto:) Protocol Links
+- Anchor Links / Page Jumps (href="#id")
+- Download Attribute (download)
+- Relationship Attributes (rel="noopener", rel="noreferrer", rel="sponsored")
+
+9. ADVANCED TABLES & TABULAR DATA (LEVEL: INTERMEDIATE)
+--------------------------------------------------------------------------------
+- Table Structure (<table>, <tr>, <td>, <th>)
+- Table Layout Semantic Sections (<thead>, tbody, <tfoot>)
+- Column Control (<colgroup>, <col>)
+- Cell Merging (colspan, rowspan attributes)
+- Table Captions (<caption>)
+- Accessible Tables (scope and headers attributes)
+
+10. EMBEDDED MULTIMEDIA & RICH OBJECTS (LEVEL: INTERMEDIATE TO ADVANCED)
+--------------------------------------------------------------------------------
+- Standard Images (<img> with src, alt, width, height)
+- Responsive Images (srcset, sizes attributes)
+- Art Direction Container (<picture>, <source>)
+- Native Audio Playback (<audio> with controls, autoplay, loop, muted)
+- Native Video Playback (<video> with poster, playsinline, tracks)
+- Captions & Subtitles (<track> for VTT files)
+- External Document Embedding (<iframe> with sandbox, loading="lazy", allow)
+- Plugin Objects (<object>, <embed>, <param>)
+
+11. INTERACTIVE & DYNAMIC ELEMENTS (LEVEL: ADVANCED)
+--------------------------------------------------------------------------------
+- Native Collapsible Accordions (<details>, <summary>)
+- Native Dialog/Modal Boxes (<dialog> with .showModal() API)
+- Progress Bars (<progress> with value, max)
+- Gauge/Scalar Measurements (<meter> with min, max, low, high, optimum)
+- Client-Side Script Templates (<template>, <slot> for Shadow DOM/Web Components)
+
+12. COMPREHENSIVE FORMS & INPUT TYPES (LEVEL: HERO)
+--------------------------------------------------------------------------------
+- Form Containers (<form> with action, method, enctype, autocomplete)
+- Labeling & Organizing (<label>, <fieldset>, <legend>)
+- Textual Inputs (type="text", password, email, url, search, tel)
+- Numeric & Range Controls (type="number", range)
+- Choice Controls (type="checkbox", radio, <select>, <option>, <optgroup>)
+- Dynamic Selection Lists (<datalist>)
+- Date, Time & Color pickers (type="date", time, datetime-local, month, week, color)
+- File Upload Handling (type="file" with accept, multiple)
+- Functional Buttons (<button type="submit/reset/button">, type="image")
+- Multi-line Input (<textarea> with rows, cols, maxlength)
+- Output Display Control (<output>)
+- Native Form Validation Attributes (required, pattern, min, max, step, minlength)
+
+13. WEB ACCESSIBILITY (ARIA & WCAG CONFORMANCE) (LEVEL: HERO)
+--------------------------------------------------------------------------------
+- Core Accessibility Principles (POUR: Perceivable, Operable, Understandable, Robust)
+- Semantic HTML vs ARIA Overuse (First Rule of ARIA)
+- Core ARIA Roles (role="button", role="dialog", role="alert", landmark roles)
+- ARIA Attributes (aria-label, aria-labelledby, aria-describedby, aria-hidden)
+- ARIA States & Properties (aria-expanded, aria-checked, aria-live)
+- Focus Management and Keyboard Accessibility
+
+14. SEARCH ENGINE OPTIMIZATION (SEO) & WEB CRAFT (LEVEL: HERO)
+--------------------------------------------------------------------------------
+- Core Semantic Document Hierarchy for Crawlers
+- Heading Distribution & Outline Algorithms
+- Image Optimization For Crawlers (Alt text accuracy, descriptive filenames)
+- Sitemaps & Robots Interaction Protocol
+- Canonicalization Concepts
+- URL Structure & Semantic Paths
+
+15. MODERN HTML5 BROWSER APIs & WORKFLOWS (LEVEL: HERO)
+--------------------------------------------------------------------------------
+- The HTML Canvas API (<canvas> context setup)
+- Vector Graphics Integration (Inline <svg> usage, path, circle, rect)
+- Drag and Drop Native API Architecture
+- Geolocation API Interface Hooks
+- Web Storage Interfaces (localStorage, sessionStorage interactions)
+- Microdata and Rich Snippets (itemscope, itemtype, itemprop)
+
+16. OPTIMIZATION, VALIDATION & BEST PRACTICES (LEVEL: HERO)
+--------------------------------------------------------------------------------
+- Critical Rendering Path & HTML Minification
+- W3C Markup Validation Service guidelines
+- Resource Hints (dns-prefetch, preconnect, prefetch, preload)
+- Security Headers & HTML Contexts (XSS mitigation, CSP basic interaction)
+- Deprecated & Obsolete Tags (Why to avoid <center>, <font>, <marquee>, <big>)
+================================================================================

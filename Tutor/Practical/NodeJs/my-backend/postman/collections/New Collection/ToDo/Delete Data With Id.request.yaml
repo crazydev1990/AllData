@@ -1,0 +1,5 @@
+$kind: http-request
+url: http://127.0.0.1:3000/api/task/delete/6b23b9f053a792091462f948
+method: DELETE
+examples: .resources/Delete Data With Id.resources/examples
+order: 6000

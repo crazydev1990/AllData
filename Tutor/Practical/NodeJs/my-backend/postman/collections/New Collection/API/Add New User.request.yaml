@@ -1,0 +1,24 @@
+$kind: http-request
+url: http://127.0.0.1:3000/createUser
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\":2,\r
+
+    \    \"name\":\"Yashpal Modi\",\r
+
+    \    \"email\":\"yashpalmodi@gmail.com\",\r
+
+    \    \"age\":36,\r
+
+    \    \"password\":\"156458\",\r
+
+    \    \"city\":\"Surat\",\r
+
+    \    \"skills\":[\"HTML\",\"CSS\"]\r
+
+    }"
+examples: .resources/Add New User.resources/examples
+order: 1000

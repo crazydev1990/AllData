@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment variables (Security માટે)
+.env
+
+# Compressed & Large files
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.pdf
+
+# Temporary & Backup folders/files
+.tmp_download/
+*backup*
+*.bak
+*.tmp
+*.log
+*.bundle
+
+# Build folders
+dist/
+build/

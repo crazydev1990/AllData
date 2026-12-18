@@ -1,0 +1,57 @@
+$kind: http-example
+request:
+  url: http://127.0.0.1:3000
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "588"
+    ETag: W/"24c-738ugk1FvKXkPwMgmq+8GBn4tsY"
+    Date: Wed, 16 Dec 2026 02:30:20 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "statusCode": 200,
+        "success": true,
+        "message": "Users Object data fetched successfully",
+        "data": [
+          {
+            "_id": "6b21f5c980ea4c455af68656",
+            "name": "Yash Modi",
+            "email": "yashmodi@gmail.com",
+            "password": "123456",
+            "age": 37,
+            "city": "Ahmedabad",
+            "skills": [
+              "PHP",
+              "Laravel",
+              "React"
+            ],
+            "createdAt": "2026-12-16T02:22:01.890Z",
+            "updatedAt": "2026-12-16T02:22:01.890Z",
+            "__v": 0
+          },
+          {
+            "_id": "6b21f73180ea4c455af68657",
+            "name": "Yashpal Modi",
+            "email": "yashpalmodi@gmail.com",
+            "password": "156458",
+            "age": 36,
+            "city": "Surat",
+            "skills": [
+              "HTML",
+              "CSS"
+            ],
+            "createdAt": "2026-12-16T02:28:01.725Z",
+            "updatedAt": "2026-12-16T02:28:01.725Z",
+            "__v": 0
+          }
+        ]
+      }
+order: 2000

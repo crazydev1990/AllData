@@ -1,0 +1,4 @@
+[submodule "demo"]
+    path = demo (Unzipped Files)/demo
+    url = https://github.com/crazydev1990/MyNotes.git
+    branch = feature/cart

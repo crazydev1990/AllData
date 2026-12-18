@@ -1,0 +1,33 @@
+cat >> .gitignore <<'EOF'
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp.driveupload/
+
+# Logs
+*.log
+
+# Cache
+.cache/
+.vite/
+
+# Generated files
+searchIndex.json
+
+# Backup files
+*.bak
+*.old
+EOF
+# Git backup folders
+.git-backup/
+**/.git-backup/
+
+# Temporary Google Drive uploads
+**/.tmp.driveupload/
